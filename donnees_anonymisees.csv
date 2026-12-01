@@ -1,0 +1,1159 @@
+﻿id_anonyme;sexe;tranche_revenus;tranche_age;tranche_residence;a_des_enfants;enfant_conduite_accompagne;formation;usage_vehicule;type_vehicule;est_rouge;age_vehicule;type_conduite;points_perdus;formule;Année;Mois
+1;F;[100k€ et +];18-25 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Sports Car;no;7;Highly Urban/ Urban;0;dev_integral;2022;2
+2;F;[40-60k€[;66 ans et +;[0-100k€[;Oui;1;High School;Private;Minivan;no;1;Highly Urban/ Urban;2;dev_express;2022;5
+3;F;[20-40k€[;36-45 ans;[0-100k€[;Oui;0;High School;Private;Pickup;no;4;Highly Rural/ Rural;0;dev_express;2022;1
+4;F;[0-20k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;SUV;no;5;Highly Urban/ Urban;3;dev_integral;2022;4
+5;M;Non renseigné;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;no;12;Highly Urban/ Urban;2;dev_vip;2022;3
+6;F;[60-80k€[;26-35 ans;[200-300k€[;Oui;0;Bachelors;Private;SUV;no;15;Highly Rural/ Rural;2;dev_premium;2022;3
+7;F;[100k€ et +];66 ans et +;[300k€ et +];Oui;2;Bachelors;Commercial;Minivan;no;9;Highly Rural/ Rural;0;dev_express;2022;3
+8;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;1;dev_premium;2022;3
+9;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;Minivan;no;14;Highly Urban/ Urban;0;dev_premium;2022;1
+10;F;Non renseigné;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;10;Highly Urban/ Urban;1;dev_integral;2022;3
+11;F;[20-40k€[;46-55 ans;[0-100k€[;Oui;1;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_express;2022;5
+12;M;[20-40k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;1
+13;F;[60-80k€[;66 ans et +;[0-100k€[;Non;0;PhD;Private;SUV;no;18;Highly Urban/ Urban;0;dev_express;2022;5
+14;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;Van;no;6;Highly Rural/ Rural;5;dev_integral;2022;5
+15;M;[20-40k€[;66 ans et +;[200-300k€[;Oui;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;4
+16;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Minivan;no;13;Highly Urban/ Urban;0;dev_express;2022;5
+17;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;0;dev_integral;2022;4
+18;F;[40-60k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Commercial;Van;yes;8;Highly Urban/ Urban;1;dev_express;2022;3
+19;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;0;dev_express;2022;2
+20;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;0;dev_integral;2022;4
+21;M;[60-80k€[;26-35 ans;[200-300k€[;Oui;0;Masters;Private;Minivan;no;16;Highly Rural/ Rural;0;dev_express;2022;3
+22;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;Minivan;no;;Highly Urban/ Urban;1;dev_premium;2022;3
+23;F;Non renseigné;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Van;yes;7;Highly Urban/ Urban;0;dev_premium;2022;5
+24;F;[40-60k€[;66 ans et +;[200-300k€[;Oui;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;5;dev_premium;2022;2
+25;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;1;dev_express;2022;4
+26;M;Non renseigné;56-65 ans;Non renseigné;Non;0;High School;Private;Minivan;yes;;Highly Rural/ Rural;1;dev_express;2022;4
+27;F;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;1;Highly Rural/ Rural;0;dev_integral;2022;3
+28;F;[60-80k€[;36-45 ans;[200-300k€[;Non;0;Masters;Private;SUV;no;;Highly Urban/ Urban;5;dev_integral;2022;4
+29;F;[40-60k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_vip;2022;3
+30;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;17;Highly Urban/ Urban;0;dev_premium;2022;2
+31;F;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_express;2022;1
+32;M;[20-40k€[;36-45 ans;[0-100k€[;Oui;0;High School;Commercial;Minivan;yes;5;Highly Rural/ Rural;6;dev_integral;2022;4
+33;F;[100k€ et +];56-65 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;3;dev_express;2022;3
+34;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;SUV;no;6;Highly Rural/ Rural;2;dev_premium;2022;2
+35;M;[60-80k€[;36-45 ans;[200-300k€[;Oui;1;Masters;Private;Sports Car;no;12;Highly Urban/ Urban;0;dev_express;2022;2
+36;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;2
+37;F;[20-40k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Commercial;Sports Car;no;15;Highly Urban/ Urban;0;dev_express;2022;2
+38;F;[80-100k€[;18-25 ans;[300k€ et +];Oui;0;Masters;Private;SUV;no;14;Highly Urban/ Urban;2;dev_integral;2022;2
+39;F;[100k€ et +];46-55 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_integral;2022;5
+40;M;[40-60k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;SUV;no;11;Highly Rural/ Rural;1;dev_premium;2022;3
+41;F;Non renseigné;18-25 ans;[0-100k€[;Oui;2;Bachelors;Private;Sports Car;no;10;Highly Urban/ Urban;0;dev_express;2022;5
+42;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;8;Highly Urban/ Urban;5;dev_express;2022;4
+43;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Pickup;yes;10;Highly Urban/ Urban;0;dev_express;2022;3
+44;F;[40-60k€[;56-65 ans;[100-200k€[;Oui;1;High School;Private;Pickup;yes;;Highly Urban/ Urban;0;dev_premium;2022;4
+45;M;[60-80k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;13;Highly Urban/ Urban;0;dev_integral;2022;1
+46;F;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;4;dev_express;2022;2
+47;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;1;dev_express;2022;4
+48;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;yes;13;Highly Urban/ Urban;1;dev_integral;2022;2
+49;M;[80-100k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Commercial;Van;yes;7;Highly Urban/ Urban;0;dev_integral;2022;3
+50;F;[40-60k€[;36-45 ans;[100-200k€[;Oui;1;High School;Private;Van;yes;1;Highly Rural/ Rural;1;dev_integral;2022;4
+51;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;7;dev_integral;2022;3
+52;F;[40-60k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;Minivan;no;5;Highly Urban/ Urban;1;dev_express;2022;3
+53;M;[100k€ et +];18-25 ans;[200-300k€[;Non;0;Bachelors;Private;Minivan;no;7;Highly Urban/ Urban;0;dev_express;2022;5
+54;F;[40-60k€[;46-55 ans;[0-100k€[;Non;0;Masters;Private;Sports Car;no;19;Highly Urban/ Urban;0;dev_express;2022;5
+55;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;8;Highly Rural/ Rural;5;dev_express;2022;4
+56;M;[60-80k€[;46-55 ans;[300k€ et +];Non;0;PhD;Private;Van;no;13;Highly Urban/ Urban;0;dev_premium;2022;1
+57;F;[40-60k€[;46-55 ans;[100-200k€[;Oui;0;Masters;Commercial;Van;yes;9;Highly Urban/ Urban;4;dev_integral;2022;5
+58;M;[60-80k€[;26-35 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;12;Highly Urban/ Urban;2;dev_express;2022;4
+59;F;[20-40k€[;66 ans et +;Non renseigné;Oui;1;High School;Private;Van;yes;1;Highly Urban/ Urban;0;dev_express;2022;1
+60;F;[20-40k€[;26-35 ans;[0-100k€[;Oui;1;High School;Private;Sports Car;no;7;Highly Urban/ Urban;1;dev_express;2022;4
+61;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;Minivan;no;16;Highly Urban/ Urban;0;dev_integral;2022;3
+62;F;[40-60k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Private;Pickup;no;8;Highly Urban/ Urban;0;dev_express;2022;4
+63;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Van;no;5;Highly Urban/ Urban;0;dev_integral;2022;5
+64;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_express;2022;5
+65;F;[0-20k€[;18-25 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;6;Highly Urban/ Urban;0;dev_integral;2022;4
+66;M;[60-80k€[;46-55 ans;[200-300k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;5;dev_express;2022;5
+67;M;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Pickup;no;7;Highly Urban/ Urban;0;dev_express;2022;5
+68;M;[0-20k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;5;Highly Rural/ Rural;3;dev_express;2022;5
+69;M;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;Bachelors;Private;SUV;yes;13;Highly Urban/ Urban;2;dev_express;2022;4
+70;F;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;Pickup;no;3;Highly Urban/ Urban;1;dev_integral;2022;1
+71;F;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;1
+72;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;PhD;Private;SUV;no;12;Highly Urban/ Urban;2;dev_express;2022;1
+73;M;[80-100k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;9;Highly Urban/ Urban;2;dev_integral;2022;4
+74;F;[60-80k€[;66 ans et +;Non renseigné;Oui;0;High School;Private;Minivan;no;9;Highly Rural/ Rural;2;dev_premium;2022;2
+75;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Pickup;no;8;Highly Urban/ Urban;0;dev_express;2022;1
+76;F;[100k€ et +];26-35 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;18;Highly Urban/ Urban;1;dev_integral;2022;4
+77;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;5;dev_express;2022;5
+78;M;[40-60k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Commercial;Panel Truck;no;11;Highly Urban/ Urban;4;dev_premium;2022;1
+79;F;[40-60k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;6;Highly Urban/ Urban;4;dev_express;2022;2
+80;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_premium;2022;4
+81;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Sports Car;no;3;Highly Rural/ Rural;0;dev_express;2022;1
+82;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;High School;Commercial;Van;yes;8;Highly Rural/ Rural;0;dev_express;2022;2
+83;F;[20-40k€[;56-65 ans;Non renseigné;Oui;0;Bachelors;Commercial;SUV;no;4;Highly Urban/ Urban;0;dev_express;2022;4
+84;M;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;;Highly Rural/ Rural;1;dev_express;2022;5
+85;M;[40-60k€[;56-65 ans;Non renseigné;Non;0;High School;Commercial;Pickup;yes;8;Highly Urban/ Urban;2;dev_express;2022;1
+86;M;[40-60k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;9;Highly Urban/ Urban;0;dev_express;2022;3
+87;M;Non renseigné;46-55 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;17;Highly Urban/ Urban;0;dev_premium;2022;1
+88;F;[20-40k€[;18-25 ans;[0-100k€[;Oui;1;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;5
+89;M;[40-60k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;13;Highly Urban/ Urban;0;dev_premium;2022;2
+90;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;Masters;Private;Sports Car;no;2;Highly Rural/ Rural;0;dev_integral;2022;1
+91;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;3;dev_express;2022;4
+92;F;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;1;dev_premium;2022;3
+93;F;[80-100k€[;18-25 ans;[200-300k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;6;dev_premium;2022;2
+94;M;[40-60k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;Van;yes;1;Highly Urban/ Urban;0;dev_express;2022;1
+95;F;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Pickup;no;11;Highly Urban/ Urban;4;dev_integral;2022;4
+96;F;[20-40k€[;46-55 ans;Non renseigné;Non;0;High School;Commercial;Pickup;yes;5;Highly Rural/ Rural;1;dev_integral;2022;1
+97;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;7;dev_express;2022;3
+98;F;[40-60k€[;26-35 ans;[100-200k€[;Oui;1;High School;Private;Minivan;yes;6;Highly Urban/ Urban;0;dev_integral;2022;4
+99;M;[60-80k€[;36-45 ans;[200-300k€[;Oui;0;PhD;Private;Van;yes;8;Highly Urban/ Urban;1;dev_integral;2022;5
+100;M;[60-80k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;2
+101;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;Masters;Commercial;Pickup;no;12;Highly Urban/ Urban;2;dev_integral;2022;2
+102;F;[40-60k€[;18-25 ans;[200-300k€[;Oui;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+103;M;[100k€ et +];46-55 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;11;Highly Urban/ Urban;6;dev_integral;2022;1
+104;M;[100k€ et +];18-25 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;17;Highly Urban/ Urban;4;dev_express;2022;1
+105;M;[60-80k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;yes;12;Highly Urban/ Urban;1;dev_premium;2022;5
+106;M;Non renseigné;18-25 ans;[300k€ et +];Oui;0;PhD;Commercial;Panel Truck;yes;14;Highly Urban/ Urban;0;dev_integral;2022;3
+107;F;[0-20k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;Minivan;no;5;Highly Urban/ Urban;0;dev_integral;2022;1
+108;M;[60-80k€[;36-45 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Minivan;yes;12;Highly Rural/ Rural;1;dev_integral;2022;3
+109;F;[100k€ et +];56-65 ans;[300k€ et +];Oui;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;5;dev_express;2022;1
+110;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;9;Highly Urban/ Urban;0;dev_premium;2022;4
+111;M;[60-80k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Commercial;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;1
+112;M;[100k€ et +];46-55 ans;[200-300k€[;Oui;1;Bachelors;Commercial;Minivan;no;12;Highly Urban/ Urban;0;dev_express;2022;5
+113;M;[0-20k€[;66 ans et +;[100-200k€[;Oui;0;High School;Private;SUV;no;8;Highly Urban/ Urban;0;dev_express;2022;3
+114;F;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Minivan;no;6;Highly Urban/ Urban;2;dev_express;2022;3
+115;F;[80-100k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;14;Highly Urban/ Urban;0;dev_premium;2022;1
+116;F;[20-40k€[;46-55 ans;[100-200k€[;Oui;1;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_premium;2022;1
+117;F;[40-60k€[;66 ans et +;[100-200k€[;Oui;1;Bachelors;Private;Sports Car;no;11;Highly Rural/ Rural;0;dev_express;2022;1
+118;F;[0-20k€[;56-65 ans;[100-200k€[;Oui;2;High School;Private;Pickup;no;7;Highly Urban/ Urban;0;dev_integral;2022;1
+119;M;[40-60k€[;18-25 ans;[0-100k€[;Oui;2;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;2;dev_integral;2022;5
+120;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_integral;2022;5
+121;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;PhD;Private;SUV;no;13;Highly Rural/ Rural;0;dev_integral;2022;2
+122;M;[80-100k€[;56-65 ans;[300k€ et +];Oui;0;Masters;Private;Minivan;yes;11;Highly Urban/ Urban;2;dev_express;2022;2
+123;M;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;5
+124;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;Pickup;yes;11;Highly Urban/ Urban;0;dev_integral;2022;1
+125;F;[20-40k€[;26-35 ans;[100-200k€[;Oui;0;Masters;Private;Van;no;9;Highly Urban/ Urban;4;dev_integral;2022;1
+126;M;[80-100k€[;26-35 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;8;Highly Urban/ Urban;0;dev_integral;2022;4
+127;M;[100k€ et +];66 ans et +;[200-300k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;2;dev_integral;2022;4
+128;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;yes;1;Highly Rural/ Rural;7;dev_express;2022;3
+129;M;[40-60k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Sports Car;no;;Highly Urban/ Urban;1;dev_premium;2022;4
+130;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;13;Highly Urban/ Urban;1;dev_express;2022;4
+131;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;Bachelors;Private;Sports Car;no;13;Highly Urban/ Urban;0;dev_express;2022;2
+132;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;Minivan;no;9;Highly Urban/ Urban;8;dev_vip;2022;5
+133;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;3
+134;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;5;Highly Urban/ Urban;3;dev_express;2022;2
+135;F;[40-60k€[;18-25 ans;[100-200k€[;Oui;1;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;4
+136;F;[80-100k€[;66 ans et +;[0-100k€[;Oui;0;Masters;Private;Minivan;no;16;Highly Urban/ Urban;0;dev_integral;2022;5
+137;M;[40-60k€[;18-25 ans;[200-300k€[;Non;0;Masters;Commercial;Van;yes;15;Highly Urban/ Urban;2;dev_integral;2022;3
+138;M;[100k€ et +];26-35 ans;[300k€ et +];Oui;3;Masters;Commercial;Van;no;9;Highly Urban/ Urban;4;dev_express;2022;5
+139;M;[40-60k€[;46-55 ans;[100-200k€[;Oui;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;4;dev_express;2022;5
+140;F;Non renseigné;36-45 ans;[0-100k€[;Oui;0;High School;Private;Sports Car;no;7;Highly Urban/ Urban;6;dev_premium;2022;4
+141;M;[80-100k€[;46-55 ans;[200-300k€[;Non;0;High School;Commercial;Sports Car;no;9;Highly Urban/ Urban;2;dev_integral;2022;3
+142;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;9;Highly Urban/ Urban;0;dev_integral;2022;2
+143;F;[100k€ et +];18-25 ans;[300k€ et +];Oui;0;Bachelors;Private;Pickup;yes;12;Highly Urban/ Urban;0;dev_integral;2022;1
+144;M;[40-60k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;15;Highly Urban/ Urban;5;dev_premium;2022;2
+145;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Commercial;SUV;no;;Highly Urban/ Urban;7;dev_express;2022;5
+146;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;11;Highly Urban/ Urban;2;dev_express;2022;5
+147;M;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;0;dev_integral;2022;2
+148;M;[20-40k€[;36-45 ans;[0-100k€[;Oui;1;High School;Private;SUV;no;10;Highly Rural/ Rural;1;dev_integral;2022;4
+149;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;SUV;no;19;Highly Urban/ Urban;0;dev_integral;2022;3
+150;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;Minivan;no;15;Highly Rural/ Rural;0;dev_express;2022;2
+151;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_integral;2022;2
+152;F;[60-80k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;5;Highly Urban/ Urban;2;dev_express;2022;3
+153;F;Non renseigné;56-65 ans;[300k€ et +];Oui;0;PhD;Private;Minivan;yes;1;Highly Urban/ Urban;3;dev_express;2022;1
+154;M;[20-40k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;4;Highly Urban/ Urban;1;dev_express;2022;3
+155;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;High School;Commercial;Pickup;yes;9;Highly Rural/ Rural;0;dev_integral;2022;2
+156;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;2;PhD;Commercial;Van;yes;12;Highly Urban/ Urban;0;dev_integral;2022;1
+157;F;[0-20k€[;66 ans et +;[100-200k€[;Oui;0;High School;Private;Sports Car;no;4;Highly Urban/ Urban;5;dev_express;2022;4
+158;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;Pickup;no;15;Highly Urban/ Urban;0;dev_integral;2022;4
+159;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Bachelors;Commercial;Minivan;yes;9;Highly Rural/ Rural;0;dev_integral;2022;5
+160;M;[80-100k€[;56-65 ans;[200-300k€[;Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;6;dev_integral;2022;2
+161;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;1;Bachelors;Private;Sports Car;no;8;Highly Urban/ Urban;0;dev_integral;2022;5
+162;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Bachelors;Private;SUV;no;12;Highly Urban/ Urban;2;dev_premium;2022;3
+163;F;[100k€ et +];46-55 ans;[300k€ et +];Oui;2;Masters;Private;Minivan;no;12;Highly Rural/ Rural;1;dev_integral;2022;2
+164;F;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Masters;Private;Minivan;no;14;Highly Urban/ Urban;0;dev_integral;2022;4
+165;F;[0-20k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;Sports Car;no;8;Highly Rural/ Rural;1;dev_express;2022;4
+166;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;1;High School;Private;Minivan;no;1;Highly Urban/ Urban;1;dev_express;2022;4
+167;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Masters;Private;Sports Car;no;17;Highly Urban/ Urban;0;dev_integral;2022;5
+168;F;[40-60k€[;18-25 ans;[0-100k€[;Oui;0;High School;Commercial;Pickup;yes;4;Highly Urban/ Urban;0;dev_integral;2022;5
+169;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;no;;Highly Urban/ Urban;1;dev_integral;2022;4
+170;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;SUV;no;11;Highly Urban/ Urban;2;dev_integral;2022;5
+171;M;[60-80k€[;36-45 ans;[200-300k€[;Oui;0;Bachelors;Private;Pickup;yes;11;Highly Urban/ Urban;1;dev_express;2022;2
+172;F;[0-20k€[;26-35 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;2;dev_integral;2022;5
+173;M;[80-100k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;11;Highly Rural/ Rural;0;dev_integral;2022;2
+174;F;[60-80k€[;46-55 ans;[100-200k€[;Oui;0;PhD;Private;Minivan;yes;20;Highly Urban/ Urban;0;dev_integral;2022;5
+175;M;[0-20k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;2;dev_express;2022;4
+176;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Commercial;Pickup;no;;Highly Urban/ Urban;6;dev_integral;2022;1
+177;F;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Commercial;Van;no;12;Highly Urban/ Urban;0;dev_express;2022;2
+178;M;Non renseigné;26-35 ans;[0-100k€[;Non;0;Masters;Private;Sports Car;no;16;Highly Urban/ Urban;0;dev_express;2022;1
+179;M;[0-20k€[;56-65 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;1
+180;F;[40-60k€[;46-55 ans;[100-200k€[;Oui;0;High School;Commercial;Van;yes;6;Highly Urban/ Urban;0;dev_premium;2022;5
+181;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Pickup;no;;Highly Urban/ Urban;1;dev_express;2022;5
+182;F;[20-40k€[;18-25 ans;[200-300k€[;Oui;3;High School;Commercial;Van;no;6;Highly Rural/ Rural;1;dev_express;2022;2
+183;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;yes;13;Highly Rural/ Rural;0;dev_integral;2022;1
+184;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Van;yes;10;Highly Urban/ Urban;0;dev_premium;2022;1
+185;F;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;1;dev_express;2022;5
+186;M;[40-60k€[;18-25 ans;[200-300k€[;Oui;2;High School;Commercial;SUV;no;5;Highly Urban/ Urban;6;dev_premium;2022;4
+187;F;[20-40k€[;56-65 ans;Non renseigné;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+188;F;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;Masters;Private;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;5
+189;F;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;1
+190;F;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;11;Highly Urban/ Urban;0;dev_vip;2022;5
+191;M;[60-80k€[;46-55 ans;[0-100k€[;Non;0;Masters;Commercial;Van;yes;;Highly Urban/ Urban;5;dev_express;2022;5
+192;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;3;dev_premium;2022;1
+193;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Private;Sports Car;no;7;Highly Rural/ Rural;0;dev_integral;2022;1
+194;F;[40-60k€[;26-35 ans;[100-200k€[;Non;0;High School;Commercial;Panel Truck;no;1;Highly Urban/ Urban;1;dev_premium;2022;1
+195;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;0;dev_integral;2022;2
+196;F;[40-60k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Private;Sports Car;no;7;Highly Urban/ Urban;3;dev_premium;2022;4
+197;F;[40-60k€[;46-55 ans;[0-100k€[;Oui;0;PhD;Private;Minivan;no;17;Highly Urban/ Urban;4;dev_express;2022;2
+198;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;no;13;Highly Urban/ Urban;2;dev_express;2022;4
+199;F;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;4;Highly Urban/ Urban;0;dev_integral;2022;5
+200;F;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;no;;Highly Rural/ Rural;0;dev_express;2022;2
+201;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Sports Car;yes;8;Highly Urban/ Urban;9;dev_express;2022;3
+202;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;High School;Commercial;Pickup;yes;7;Highly Urban/ Urban;4;dev_integral;2022;5
+203;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;1;High School;Commercial;Minivan;yes;1;Highly Urban/ Urban;0;dev_premium;2022;4
+204;F;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;SUV;no;14;Highly Rural/ Rural;2;dev_premium;2022;4
+205;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;High School;Private;Sports Car;no;7;Highly Urban/ Urban;3;dev_express;2022;4
+206;M;[40-60k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;yes;1;Highly Urban/ Urban;0;dev_express;2022;3
+207;M;[60-80k€[;66 ans et +;Non renseigné;Non;0;Bachelors;Commercial;Minivan;yes;;Highly Urban/ Urban;6;dev_integral;2022;5
+208;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;12;Highly Rural/ Rural;0;dev_express;2022;2
+209;M;[20-40k€[;56-65 ans;[100-200k€[;Oui;1;High School;Commercial;Panel Truck;yes;8;Highly Urban/ Urban;1;dev_premium;2022;4
+210;F;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;5;Highly Rural/ Rural;0;dev_integral;2022;4
+211;F;[40-60k€[;18-25 ans;[100-200k€[;Oui;1;Bachelors;Private;Minivan;no;8;Highly Rural/ Rural;1;dev_integral;2022;1
+212;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;PhD;Commercial;Panel Truck;yes;16;Highly Urban/ Urban;1;dev_express;2022;3
+213;F;[40-60k€[;56-65 ans;[0-100k€[;Non;0;PhD;Private;SUV;yes;;Highly Urban/ Urban;1;dev_integral;2022;5
+214;F;[40-60k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;Van;no;5;Highly Urban/ Urban;1;dev_express;2022;1
+215;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Van;no;;Highly Urban/ Urban;5;dev_integral;2022;2
+216;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;13;Highly Urban/ Urban;0;dev_premium;2022;1
+217;F;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;Pickup;yes;6;Highly Urban/ Urban;2;dev_express;2022;3
+218;F;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;19;Highly Urban/ Urban;8;dev_premium;2022;4
+219;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_premium;2022;4
+220;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;Minivan;no;1;Highly Rural/ Rural;1;dev_integral;2022;4
+221;M;[100k€ et +];66 ans et +;[200-300k€[;Oui;0;PhD;Private;Sports Car;no;16;Highly Urban/ Urban;0;dev_integral;2022;1
+222;M;Non renseigné;66 ans et +;[100-200k€[;Oui;1;PhD;Commercial;Pickup;no;18;Highly Rural/ Rural;0;dev_integral;2022;5
+223;F;[60-80k€[;26-35 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;3;Highly Urban/ Urban;4;dev_premium;2022;1
+224;F;[100k€ et +];18-25 ans;[300k€ et +];Oui;0;Bachelors;Commercial;SUV;no;5;Highly Urban/ Urban;5;dev_integral;2022;1
+225;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;5
+226;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;4;dev_express;2022;5
+227;F;[20-40k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;3;dev_integral;2022;3
+228;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;3;Highly Rural/ Rural;0;dev_premium;2022;2
+229;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_premium;2022;3
+230;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;5;dev_express;2022;1
+231;F;[40-60k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;3;dev_express;2022;5
+232;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;2;Bachelors;Private;Minivan;yes;7;Highly Urban/ Urban;0;dev_express;2022;5
+233;F;[60-80k€[;26-35 ans;[200-300k€[;Non;0;PhD;Private;Minivan;yes;;Highly Urban/ Urban;3;dev_express;2022;1
+234;F;[60-80k€[;36-45 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;10;Highly Urban/ Urban;2;dev_express;2022;1
+235;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;7;Highly Rural/ Rural;2;dev_integral;2022;4
+236;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Pickup;no;16;Highly Urban/ Urban;0;dev_integral;2022;3
+237;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;PhD;Commercial;Panel Truck;no;15;Highly Urban/ Urban;0;dev_premium;2022;3
+238;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+239;M;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;5;dev_integral;2022;5
+240;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;PhD;Private;Minivan;yes;10;Highly Urban/ Urban;3;dev_integral;2022;2
+241;F;[60-80k€[;36-45 ans;Non renseigné;Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_express;2022;5
+242;M;[80-100k€[;56-65 ans;[300k€ et +];Non;0;High School;Commercial;SUV;no;7;Highly Urban/ Urban;0;dev_express;2022;2
+243;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Commercial;Pickup;yes;11;Highly Urban/ Urban;0;dev_express;2022;3
+244;F;[60-80k€[;66 ans et +;Non renseigné;Oui;1;Masters;Private;Sports Car;no;12;Highly Urban/ Urban;6;dev_express;2022;5
+245;M;[40-60k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;5;Highly Urban/ Urban;3;dev_integral;2022;5
+246;F;Non renseigné;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Van;yes;12;Highly Urban/ Urban;3;dev_integral;2022;1
+247;M;[60-80k€[;26-35 ans;[100-200k€[;Oui;2;High School;Commercial;Pickup;no;7;Highly Urban/ Urban;0;dev_premium;2022;5
+248;M;[0-20k€[;18-25 ans;[100-200k€[;Oui;0;High School;Commercial;Van;yes;1;Highly Rural/ Rural;0;dev_integral;2022;1
+249;M;[20-40k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;Pickup;yes;10;Highly Urban/ Urban;0;dev_integral;2022;4
+250;F;[80-100k€[;26-35 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;2;dev_integral;2022;4
+251;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;20;Highly Urban/ Urban;1;dev_integral;2022;1
+252;F;[40-60k€[;26-35 ans;[0-100k€[;Non;0;High School;Commercial;SUV;no;12;Highly Rural/ Rural;5;dev_express;2022;5
+253;M;[40-60k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Commercial;Minivan;no;6;Highly Urban/ Urban;3;dev_premium;2022;1
+254;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;Van;yes;18;Highly Urban/ Urban;0;dev_express;2022;2
+255;M;[20-40k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;8;Highly Urban/ Urban;0;dev_integral;2022;4
+256;M;[80-100k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Van;yes;;Highly Rural/ Rural;2;dev_premium;2022;5
+257;M;Non renseigné;56-65 ans;[100-200k€[;Oui;0;Masters;Private;Minivan;no;16;Highly Urban/ Urban;0;dev_integral;2022;2
+258;F;[20-40k€[;18-25 ans;Non renseigné;Oui;1;High School;Private;Minivan;no;5;Highly Urban/ Urban;0;dev_express;2022;2
+259;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;0;dev_premium;2022;3
+260;F;[40-60k€[;66 ans et +;Non renseigné;Non;0;Bachelors;Commercial;Panel Truck;no;10;Highly Urban/ Urban;4;dev_express;2022;2
+261;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;no;8;Highly Urban/ Urban;5;dev_integral;2022;4
+262;F;[80-100k€[;66 ans et +;[300k€ et +];Oui;0;Bachelors;Commercial;Van;yes;9;Highly Urban/ Urban;1;dev_express;2022;2
+263;M;[100k€ et +];18-25 ans;[0-100k€[;Non;0;Masters;Commercial;Pickup;no;17;Highly Urban/ Urban;0;dev_integral;2022;3
+264;M;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;Van;no;10;Highly Urban/ Urban;7;dev_express;2022;3
+265;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;4;dev_integral;2022;5
+266;M;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;1;dev_integral;2022;4
+267;M;[80-100k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;1;Highly Rural/ Rural;1;dev_premium;2022;1
+268;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Commercial;Panel Truck;no;11;Highly Urban/ Urban;4;dev_express;2022;3
+269;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;1
+270;F;[100k€ et +];56-65 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;13;Highly Urban/ Urban;4;dev_premium;2022;5
+271;F;[40-60k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Commercial;Sports Car;no;12;Highly Urban/ Urban;4;dev_integral;2022;2
+272;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Commercial;Pickup;no;13;Highly Urban/ Urban;3;dev_express;2022;2
+273;F;[80-100k€[;36-45 ans;[200-300k€[;Non;0;High School;Commercial;Van;no;8;Highly Urban/ Urban;3;dev_integral;2022;4
+274;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;High School;Private;Van;no;1;Highly Urban/ Urban;0;dev_express;2022;1
+275;M;[40-60k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;SUV;no;1;Highly Urban/ Urban;2;dev_express;2022;4
+276;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;PhD;Commercial;Panel Truck;no;10;Highly Urban/ Urban;5;dev_express;2022;4
+277;M;[80-100k€[;26-35 ans;[200-300k€[;Oui;2;Bachelors;Commercial;Pickup;no;8;Highly Urban/ Urban;4;dev_integral;2022;1
+278;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;5;dev_express;2022;3
+279;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;no;20;Highly Urban/ Urban;3;dev_integral;2022;3
+280;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;2;Highly Urban/ Urban;3;dev_integral;2022;1
+281;M;[60-80k€[;56-65 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;12;Highly Urban/ Urban;0;dev_integral;2022;5
+282;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;PhD;Private;Sports Car;no;11;Highly Urban/ Urban;5;dev_premium;2022;1
+283;F;[60-80k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;12;Highly Rural/ Rural;0;dev_integral;2022;3
+284;F;[20-40k€[;36-45 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;4;dev_integral;2022;4
+285;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;2
+286;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;2;dev_integral;2022;1
+287;F;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;10;Highly Rural/ Rural;0;dev_integral;2022;1
+288;M;Non renseigné;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Minivan;no;7;Highly Urban/ Urban;2;dev_integral;2022;1
+289;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;17;Highly Urban/ Urban;0;dev_express;2022;2
+290;M;[60-80k€[;56-65 ans;[100-200k€[;Oui;0;Bachelors;Private;Pickup;no;14;Highly Urban/ Urban;1;dev_premium;2022;1
+291;M;[40-60k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Pickup;no;9;Highly Urban/ Urban;4;dev_express;2022;3
+292;M;[40-60k€[;18-25 ans;[200-300k€[;Non;0;High School;Private;Pickup;no;8;Highly Urban/ Urban;0;dev_integral;2022;3
+293;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;Masters;Private;Minivan;no;;Highly Urban/ Urban;3;dev_integral;2022;3
+294;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Van;yes;4;Highly Urban/ Urban;0;dev_integral;2022;5
+295;F;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;Masters;Private;SUV;no;1;Highly Urban/ Urban;1;dev_express;2022;5
+296;F;[80-100k€[;36-45 ans;[200-300k€[;Oui;0;Bachelors;Private;SUV;no;11;Highly Urban/ Urban;0;dev_integral;2022;5
+297;F;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;6;dev_premium;2022;4
+298;F;[100k€ et +];66 ans et +;[300k€ et +];Oui;1;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;1;dev_express;2022;2
+299;F;[60-80k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Pickup;yes;10;Highly Urban/ Urban;2;dev_integral;2022;4
+300;F;[40-60k€[;18-25 ans;[100-200k€[;Oui;0;Masters;Commercial;Panel Truck;no;21;Highly Urban/ Urban;1;dev_express;2022;3
+301;M;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Commercial;Sports Car;no;1;Highly Rural/ Rural;0;dev_integral;2022;5
+302;F;[80-100k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;Pickup;no;10;Highly Rural/ Rural;0;dev_integral;2022;4
+303;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;5
+304;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;2;High School;Private;Minivan;yes;1;Highly Urban/ Urban;3;dev_integral;2022;5
+305;F;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Pickup;no;10;Highly Rural/ Rural;0;dev_express;2022;3
+306;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Sports Car;no;12;Highly Urban/ Urban;0;dev_express;2022;1
+307;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Commercial;Pickup;yes;20;Highly Urban/ Urban;4;dev_express;2022;1
+308;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;3;Highly Urban/ Urban;0;dev_express;2022;5
+309;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Private;Minivan;no;11;Highly Urban/ Urban;0;dev_premium;2022;2
+310;F;[100k€ et +];46-55 ans;[0-100k€[;Non;0;PhD;Commercial;Panel Truck;yes;19;Highly Urban/ Urban;5;dev_express;2022;1
+311;F;[0-20k€[;46-55 ans;Non renseigné;Non;0;Bachelors;Commercial;Minivan;no;11;Highly Rural/ Rural;0;dev_express;2022;5
+312;M;[40-60k€[;26-35 ans;[100-200k€[;Non;0;High School;Commercial;Sports Car;yes;7;Highly Urban/ Urban;0;dev_express;2022;5
+313;M;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;8;Highly Rural/ Rural;0;dev_premium;2022;5
+314;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;1;Bachelors;Private;Sports Car;no;1;Highly Urban/ Urban;2;dev_integral;2022;5
+315;F;[100k€ et +];56-65 ans;[300k€ et +];Oui;0;Masters;Private;Pickup;no;12;Highly Urban/ Urban;2;dev_integral;2022;4
+316;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;2
+317;M;[100k€ et +];66 ans et +;Non renseigné;Non;0;Masters;Private;Minivan;yes;11;Highly Urban/ Urban;0;dev_premium;2022;4
+318;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Panel Truck;no;7;Highly Urban/ Urban;0;dev_integral;2022;3
+319;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;5;Highly Rural/ Rural;0;dev_express;2022;1
+320;M;Non renseigné;66 ans et +;[0-100k€[;Oui;1;High School;Private;Pickup;yes;9;Highly Rural/ Rural;0;dev_integral;2022;3
+321;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;Van;yes;14;Highly Urban/ Urban;0;dev_integral;2022;1
+322;F;[0-20k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;SUV;no;4;Highly Rural/ Rural;0;dev_integral;2022;4
+323;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;Sports Car;no;6;Highly Urban/ Urban;0;dev_integral;2022;1
+324;F;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Rural/ Rural;7;dev_express;2022;5
+325;F;[20-40k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;6;dev_express;2022;5
+326;M;[80-100k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;3;dev_express;2022;2
+327;F;[80-100k€[;66 ans et +;[300k€ et +];Non;0;Masters;Private;Minivan;yes;19;Highly Urban/ Urban;2;dev_integral;2022;2
+328;F;[20-40k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;12;Highly Urban/ Urban;3;dev_integral;2022;3
+329;F;[40-60k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;1;dev_integral;2022;3
+330;F;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;SUV;no;9;Highly Rural/ Rural;1;dev_premium;2022;5
+331;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;Pickup;yes;9;Highly Urban/ Urban;2;dev_vip;2022;1
+332;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_express;2022;2
+333;M;[20-40k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;4;Highly Urban/ Urban;0;dev_express;2022;2
+334;M;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;Bachelors;Commercial;Van;yes;7;Highly Rural/ Rural;0;dev_integral;2022;4
+335;F;[60-80k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Minivan;no;9;Highly Urban/ Urban;5;dev_integral;2022;3
+336;F;[80-100k€[;46-55 ans;[200-300k€[;Oui;0;Masters;Private;SUV;no;20;Highly Urban/ Urban;0;dev_express;2022;3
+337;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Sports Car;no;15;Highly Urban/ Urban;0;dev_integral;2022;2
+338;M;[40-60k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;yes;7;Highly Urban/ Urban;0;dev_integral;2022;5
+339;M;[100k€ et +];36-45 ans;[300k€ et +];Oui;0;Masters;Commercial;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;4
+340;F;[0-20k€[;26-35 ans;[0-100k€[;Oui;1;High School;Private;Sports Car;no;6;Highly Urban/ Urban;3;dev_express;2022;1
+341;M;[100k€ et +];56-65 ans;[300k€ et +];Oui;0;Masters;Commercial;Panel Truck;no;8;Highly Urban/ Urban;4;dev_express;2022;3
+342;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+343;M;[60-80k€[;26-35 ans;[200-300k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;7;dev_integral;2022;5
+344;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Minivan;no;5;Highly Urban/ Urban;3;dev_integral;2022;4
+345;M;[100k€ et +];46-55 ans;[0-100k€[;Non;0;High School;Commercial;Van;yes;8;Highly Urban/ Urban;1;dev_integral;2022;1
+346;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;2;dev_premium;2022;3
+347;F;[60-80k€[;18-25 ans;Non renseigné;Non;0;Masters;Commercial;Panel Truck;no;14;Highly Urban/ Urban;10;dev_express;2022;2
+348;F;[100k€ et +];18-25 ans;[300k€ et +];Oui;0;Bachelors;Commercial;Panel Truck;no;3;Highly Urban/ Urban;3;dev_integral;2022;3
+349;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_express;2022;4
+350;M;[0-20k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;Sports Car;no;1;Highly Rural/ Rural;0;dev_integral;2022;1
+351;F;[100k€ et +];66 ans et +;[200-300k€[;Oui;1;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;4;dev_vip;2022;1
+352;M;[40-60k€[;26-35 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;13;Highly Urban/ Urban;0;dev_integral;2022;1
+353;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;SUV;no;1;Highly Urban/ Urban;1;dev_integral;2022;1
+354;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Sports Car;no;20;Highly Urban/ Urban;8;dev_integral;2022;5
+355;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Panel Truck;no;1;Highly Rural/ Rural;0;dev_integral;2022;3
+356;F;[60-80k€[;46-55 ans;Non renseigné;Oui;0;Masters;Private;Minivan;no;18;Highly Urban/ Urban;2;dev_express;2022;1
+357;F;Non renseigné;46-55 ans;[100-200k€[;Non;0;Masters;Private;SUV;no;25;Highly Urban/ Urban;0;dev_integral;2022;4
+358;M;[100k€ et +];26-35 ans;[0-100k€[;Oui;0;Masters;Commercial;Panel Truck;yes;19;Highly Urban/ Urban;0;dev_integral;2022;5
+359;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;Masters;Private;Pickup;yes;17;Highly Urban/ Urban;0;dev_express;2022;5
+360;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;High School;Commercial;Pickup;yes;11;Highly Rural/ Rural;2;dev_integral;2022;1
+361;F;[40-60k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Private;Van;no;13;Highly Urban/ Urban;3;dev_express;2022;5
+362;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;SUV;no;8;Highly Rural/ Rural;0;dev_premium;2022;3
+363;M;[40-60k€[;18-25 ans;[0-100k€[;Oui;0;Bachelors;Commercial;SUV;no;5;Highly Urban/ Urban;1;dev_express;2022;5
+364;F;[40-60k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_premium;2022;1
+365;M;[0-20k€[;18-25 ans;Non renseigné;Oui;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;3;dev_integral;2022;1
+366;M;Non renseigné;56-65 ans;[0-100k€[;Oui;0;High School;Private;Minivan;yes;;Highly Urban/ Urban;1;dev_integral;2022;5
+367;F;[20-40k€[;36-45 ans;[100-200k€[;Oui;0;High School;Private;Minivan;yes;8;Highly Rural/ Rural;4;dev_integral;2022;4
+368;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;SUV;no;9;Highly Urban/ Urban;0;dev_express;2022;2
+369;F;[20-40k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Minivan;no;7;Highly Rural/ Rural;0;dev_express;2022;1
+370;M;[40-60k€[;18-25 ans;[0-100k€[;Oui;0;Bachelors;Private;Sports Car;no;13;Highly Urban/ Urban;0;dev_premium;2022;2
+371;F;[0-20k€[;26-35 ans;[0-100k€[;Oui;1;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;0;dev_express;2022;1
+372;M;Non renseigné;56-65 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;;Highly Urban/ Urban;0;dev_integral;2022;1
+373;M;[40-60k€[;66 ans et +;Non renseigné;Non;0;High School;Commercial;Panel Truck;no;8;Highly Rural/ Rural;2;dev_integral;2022;5
+374;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;3;dev_integral;2022;3
+375;F;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;3;dev_express;2022;4
+376;M;[20-40k€[;36-45 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;6;Highly Urban/ Urban;3;dev_express;2022;5
+377;F;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;Masters;Private;SUV;no;11;Highly Urban/ Urban;0;dev_premium;2022;1
+378;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;Masters;Private;Minivan;no;21;Highly Urban/ Urban;0;dev_integral;2022;5
+379;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;Minivan;yes;8;Highly Urban/ Urban;1;dev_integral;2022;1
+380;F;[80-100k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;4
+381;M;[100k€ et +];18-25 ans;[300k€ et +];Oui;0;PhD;Private;Minivan;no;18;Highly Urban/ Urban;1;dev_express;2022;1
+382;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Van;yes;7;Highly Urban/ Urban;2;dev_express;2022;1
+383;M;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Commercial;Van;no;16;Highly Urban/ Urban;3;dev_integral;2022;3
+384;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Private;Sports Car;no;14;Highly Urban/ Urban;0;dev_premium;2022;1
+385;M;[60-80k€[;18-25 ans;[100-200k€[;Oui;0;High School;Commercial;SUV;no;11;Highly Urban/ Urban;0;dev_integral;2022;5
+386;F;[20-40k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;SUV;no;4;Highly Urban/ Urban;3;dev_express;2022;4
+387;M;[100k€ et +];18-25 ans;[0-100k€[;Non;0;PhD;Private;Minivan;no;19;Highly Urban/ Urban;4;dev_express;2022;2
+388;F;Non renseigné;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Pickup;no;14;Highly Urban/ Urban;0;dev_integral;2022;3
+389;M;[20-40k€[;36-45 ans;[0-100k€[;Non;0;High School;Private;SUV;no;5;Highly Rural/ Rural;0;dev_express;2022;1
+390;M;[100k€ et +];66 ans et +;[0-100k€[;Oui;0;Masters;Private;Minivan;yes;16;Highly Urban/ Urban;0;dev_express;2022;2
+391;F;[100k€ et +];36-45 ans;[300k€ et +];Oui;1;Masters;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;4
+392;F;Non renseigné;36-45 ans;[300k€ et +];Non;0;Masters;Private;Sports Car;no;15;Highly Urban/ Urban;1;dev_integral;2022;3
+393;F;[0-20k€[;36-45 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;no;11;Highly Urban/ Urban;2;dev_express;2022;5
+394;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;yes;7;Highly Urban/ Urban;1;dev_express;2022;1
+395;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;Van;yes;3;Highly Urban/ Urban;0;dev_express;2022;3
+396;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;8;Highly Urban/ Urban;3;dev_express;2022;1
+397;F;[60-80k€[;36-45 ans;[100-200k€[;Oui;3;High School;Commercial;Pickup;no;8;Highly Urban/ Urban;1;dev_premium;2022;2
+398;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;16;Highly Rural/ Rural;0;dev_premium;2022;4
+399;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;SUV;no;10;Highly Urban/ Urban;2;dev_express;2022;2
+400;M;[80-100k€[;66 ans et +;[0-100k€[;Oui;1;Bachelors;Commercial;Minivan;no;9;Highly Rural/ Rural;0;dev_integral;2022;4
+401;F;Non renseigné;18-25 ans;[200-300k€[;Non;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;7;dev_integral;2022;2
+402;M;[100k€ et +];18-25 ans;Non renseigné;Non;0;Masters;Commercial;Panel Truck;no;5;Highly Urban/ Urban;0;dev_integral;2022;4
+403;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;5;Highly Urban/ Urban;8;dev_express;2022;1
+404;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;PhD;Commercial;Panel Truck;no;16;Highly Urban/ Urban;0;dev_express;2022;1
+405;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;PhD;Commercial;Panel Truck;yes;19;Highly Urban/ Urban;5;dev_express;2022;1
+406;F;[40-60k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;Minivan;no;7;Highly Urban/ Urban;0;dev_integral;2022;4
+407;F;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;High School;Commercial;SUV;no;8;Highly Urban/ Urban;0;dev_integral;2022;2
+408;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;High School;Private;Minivan;no;9;Highly Urban/ Urban;2;dev_premium;2022;4
+409;M;Non renseigné;36-45 ans;[200-300k€[;Non;0;PhD;Commercial;Van;yes;14;Highly Urban/ Urban;1;dev_premium;2022;3
+410;F;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;2
+411;M;[20-40k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Van;yes;1;Highly Urban/ Urban;2;dev_integral;2022;3
+412;M;[100k€ et +];46-55 ans;[200-300k€[;Non;0;Bachelors;Private;Sports Car;no;14;Highly Urban/ Urban;0;dev_express;2022;3
+413;F;[80-100k€[;66 ans et +;[300k€ et +];Non;0;Masters;Private;Pickup;no;;Highly Urban/ Urban;0;dev_premium;2022;4
+414;F;[0-20k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;16;Highly Rural/ Rural;2;dev_premium;2022;1
+415;M;[80-100k€[;66 ans et +;[0-100k€[;Non;0;Masters;Commercial;Pickup;no;16;Highly Urban/ Urban;0;dev_integral;2022;2
+416;F;[20-40k€[;46-55 ans;[100-200k€[;Non;0;Masters;Private;Pickup;no;;Highly Urban/ Urban;0;dev_express;2022;3
+417;M;[0-20k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Pickup;no;1;Highly Urban/ Urban;1;dev_integral;2022;5
+418;F;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;7;dev_integral;2022;3
+419;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Pickup;no;1;Highly Urban/ Urban;6;dev_express;2022;3
+420;F;Non renseigné;26-35 ans;[0-100k€[;Oui;0;High School;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;0;dev_integral;2022;1
+421;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;5;dev_integral;2022;5
+422;M;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Van;no;16;Highly Urban/ Urban;11;dev_integral;2022;4
+423;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;2;dev_integral;2022;4
+424;M;[80-100k€[;66 ans et +;Non renseigné;Non;0;Bachelors;Commercial;Minivan;yes;7;Highly Urban/ Urban;6;dev_integral;2022;3
+425;F;[80-100k€[;66 ans et +;Non renseigné;Non;0;Masters;Private;Sports Car;no;12;Highly Urban/ Urban;0;dev_express;2022;4
+426;M;[80-100k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;7;Highly Rural/ Rural;1;dev_premium;2022;4
+427;M;[20-40k€[;36-45 ans;[100-200k€[;Oui;2;High School;Commercial;Minivan;no;5;Highly Urban/ Urban;0;dev_premium;2022;3
+428;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;2;dev_integral;2022;4
+429;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;no;18;Highly Urban/ Urban;6;dev_express;2022;5
+430;F;[40-60k€[;66 ans et +;[100-200k€[;Oui;1;Bachelors;Private;SUV;no;11;Highly Rural/ Rural;4;dev_integral;2022;4
+431;F;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;3;dev_express;2022;1
+432;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;4;Highly Rural/ Rural;1;dev_vip;2022;5
+433;F;Non renseigné;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;yes;17;Highly Urban/ Urban;0;dev_integral;2022;1
+434;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;PhD;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_express;2022;4
+435;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Panel Truck;yes;;Highly Urban/ Urban;5;dev_integral;2022;2
+436;F;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;0;dev_express;2022;4
+437;F;[80-100k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Commercial;Pickup;no;13;Highly Urban/ Urban;3;dev_express;2022;2
+438;F;[40-60k€[;56-65 ans;[200-300k€[;Oui;0;High School;Private;Van;yes;12;Highly Urban/ Urban;0;dev_integral;2022;4
+439;M;[0-20k€[;66 ans et +;Non renseigné;Oui;0;High School;Commercial;SUV;no;6;Highly Urban/ Urban;2;dev_premium;2022;2
+440;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;Bachelors;Private;Sports Car;no;9;Highly Urban/ Urban;0;dev_integral;2022;1
+441;F;[0-20k€[;26-35 ans;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;0;dev_premium;2022;3
+442;F;Non renseigné;66 ans et +;[300k€ et +];Non;0;PhD;Private;Pickup;no;;Highly Urban/ Urban;0;dev_integral;2022;3
+443;F;[20-40k€[;46-55 ans;[100-200k€[;Non;0;Masters;Commercial;Pickup;yes;19;Highly Urban/ Urban;0;dev_integral;2022;5
+444;F;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Commercial;SUV;no;7;Highly Urban/ Urban;0;dev_express;2022;3
+445;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;PhD;Private;SUV;no;15;Highly Urban/ Urban;2;dev_express;2022;4
+446;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;3;dev_integral;2022;4
+447;M;[80-100k€[;46-55 ans;[200-300k€[;Oui;0;Masters;Private;SUV;no;9;Highly Urban/ Urban;4;dev_integral;2022;5
+448;M;[0-20k€[;56-65 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;6;Highly Urban/ Urban;1;dev_integral;2022;3
+449;F;[0-20k€[;66 ans et +;[100-200k€[;Oui;1;High School;Private;SUV;no;1;Highly Urban/ Urban;2;dev_express;2022;3
+450;F;[60-80k€[;66 ans et +;[0-100k€[;Oui;0;Masters;Private;Sports Car;no;12;Highly Urban/ Urban;0;dev_express;2022;1
+451;M;Non renseigné;26-35 ans;[200-300k€[;Non;0;High School;Commercial;Pickup;yes;4;Highly Urban/ Urban;7;dev_express;2022;1
+452;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;8;Highly Urban/ Urban;1;dev_integral;2022;3
+453;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;SUV;no;20;Highly Urban/ Urban;0;dev_premium;2022;2
+454;M;[60-80k€[;36-45 ans;[0-100k€[;Non;0;Bachelors;Commercial;Van;no;4;Highly Urban/ Urban;0;dev_express;2022;3
+455;F;[40-60k€[;18-25 ans;[100-200k€[;Oui;0;High School;Commercial;Minivan;no;10;Highly Urban/ Urban;0;dev_express;2022;5
+456;F;[80-100k€[;26-35 ans;[200-300k€[;Non;0;PhD;Commercial;Pickup;no;;Highly Urban/ Urban;0;dev_integral;2022;3
+457;F;[60-80k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;Van;yes;1;Highly Urban/ Urban;5;dev_integral;2022;2
+458;F;[0-20k€[;26-35 ans;[100-200k€[;Oui;0;Bachelors;Private;Sports Car;no;8;Highly Urban/ Urban;2;dev_premium;2022;4
+459;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Masters;Private;Pickup;yes;1;Highly Urban/ Urban;0;dev_integral;2022;3
+460;M;[80-100k€[;26-35 ans;[300k€ et +];Oui;2;Bachelors;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_integral;2022;1
+461;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Rural/ Rural;0;dev_premium;2022;3
+462;M;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;Sports Car;no;5;Highly Urban/ Urban;1;dev_express;2022;4
+463;M;[80-100k€[;26-35 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;no;12;Highly Urban/ Urban;0;dev_express;2022;2
+464;F;[40-60k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;no;11;Highly Urban/ Urban;2;dev_integral;2022;4
+465;M;[0-20k€[;66 ans et +;[100-200k€[;Oui;1;High School;Commercial;Pickup;no;5;Highly Rural/ Rural;0;dev_integral;2022;5
+466;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Pickup;yes;12;Highly Rural/ Rural;1;dev_express;2022;3
+467;F;[100k€ et +];18-25 ans;[0-100k€[;Oui;1;Masters;Commercial;Van;yes;;Highly Urban/ Urban;0;dev_express;2022;5
+468;F;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;no;;Highly Urban/ Urban;1;dev_premium;2022;1
+469;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;SUV;no;6;Highly Urban/ Urban;2;dev_integral;2022;5
+470;F;[0-20k€[;56-65 ans;[100-200k€[;Oui;3;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;6;dev_integral;2022;1
+471;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;6;Highly Urban/ Urban;7;dev_express;2022;5
+472;M;[80-100k€[;26-35 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;9;Highly Urban/ Urban;1;dev_express;2022;3
+473;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;4;Highly Urban/ Urban;7;dev_premium;2022;1
+474;F;[40-60k€[;18-25 ans;[200-300k€[;Oui;0;Masters;Private;Pickup;no;9;Highly Urban/ Urban;2;dev_integral;2022;4
+475;M;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;1;dev_express;2022;5
+476;F;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;8;dev_express;2022;3
+477;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;SUV;no;8;Highly Urban/ Urban;1;dev_integral;2022;3
+478;M;[100k€ et +];26-35 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;18;Highly Urban/ Urban;0;dev_integral;2022;4
+479;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;11;Highly Urban/ Urban;0;dev_integral;2022;4
+480;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;6;Highly Urban/ Urban;1;dev_express;2022;4
+481;F;[20-40k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;5
+482;F;[0-20k€[;66 ans et +;Non renseigné;Oui;0;High School;Private;Van;yes;1;Highly Urban/ Urban;6;dev_express;2022;5
+483;F;[60-80k€[;18-25 ans;[0-100k€[;Oui;0;Bachelors;Private;SUV;no;;Highly Urban/ Urban;0;dev_express;2022;3
+484;F;[60-80k€[;46-55 ans;[200-300k€[;Oui;2;Masters;Private;Minivan;no;7;Highly Urban/ Urban;3;dev_premium;2022;5
+485;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Private;Sports Car;no;10;Highly Urban/ Urban;1;dev_integral;2022;3
+486;F;[0-20k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_integral;2022;5
+487;F;[20-40k€[;18-25 ans;[100-200k€[;Oui;1;High School;Private;Sports Car;no;1;Highly Urban/ Urban;1;dev_integral;2022;4
+488;M;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Commercial;SUV;no;1;Highly Rural/ Rural;0;dev_premium;2022;5
+489;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Sports Car;no;10;Highly Urban/ Urban;5;dev_express;2022;2
+490;M;[20-40k€[;26-35 ans;[0-100k€[;Oui;0;High School;Commercial;Minivan;no;8;Highly Urban/ Urban;0;dev_express;2022;5
+491;F;[60-80k€[;56-65 ans;[200-300k€[;Oui;1;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;1;dev_express;2022;5
+492;M;[60-80k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Private;SUV;no;6;Highly Urban/ Urban;2;dev_express;2022;5
+493;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;11;Highly Rural/ Rural;2;dev_integral;2022;3
+494;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;4;dev_integral;2022;2
+495;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;yes;8;Highly Urban/ Urban;4;dev_premium;2022;5
+496;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;;Highly Rural/ Rural;3;dev_premium;2022;5
+497;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Van;yes;13;Highly Urban/ Urban;1;dev_integral;2022;1
+498;M;[0-20k€[;18-25 ans;[100-200k€[;Oui;2;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;1;dev_integral;2022;1
+499;M;[100k€ et +];46-55 ans;[0-100k€[;Non;0;PhD;Private;Pickup;no;19;Highly Urban/ Urban;0;dev_integral;2022;3
+500;M;[0-20k€[;66 ans et +;Non renseigné;Non;0;PhD;Private;SUV;no;9;Highly Rural/ Rural;1;dev_integral;2022;3
+501;M;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Pickup;yes;;Highly Urban/ Urban;0;dev_express;2022;5
+502;F;[100k€ et +];56-65 ans;[0-100k€[;Non;0;PhD;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_express;2022;3
+503;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Pickup;no;10;Highly Rural/ Rural;0;dev_premium;2022;5
+504;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;0;dev_integral;2022;5
+505;F;[20-40k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;0;dev_express;2022;5
+506;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Bachelors;Commercial;Van;no;12;Highly Urban/ Urban;2;dev_express;2022;5
+507;F;[40-60k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Pickup;yes;1;Highly Rural/ Rural;1;dev_integral;2022;5
+508;M;[0-20k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;yes;8;Highly Urban/ Urban;0;dev_integral;2022;3
+509;F;[100k€ et +];36-45 ans;[0-100k€[;Non;0;PhD;Commercial;Van;yes;10;Highly Urban/ Urban;3;dev_premium;2022;3
+510;F;[100k€ et +];46-55 ans;[0-100k€[;Non;0;PhD;Private;Minivan;no;13;Highly Urban/ Urban;0;dev_express;2022;3
+511;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_express;2022;1
+512;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;2;dev_express;2022;1
+513;F;[0-20k€[;18-25 ans;Non renseigné;Non;0;Bachelors;Commercial;Minivan;yes;17;Highly Urban/ Urban;1;dev_integral;2022;4
+514;M;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;7;Highly Rural/ Rural;0;dev_premium;2022;5
+515;M;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;21;Highly Urban/ Urban;0;dev_express;2022;4
+516;M;[100k€ et +];46-55 ans;[300k€ et +];Oui;0;Bachelors;Private;Minivan;yes;8;Highly Urban/ Urban;0;dev_integral;2022;3
+517;F;[60-80k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Minivan;no;1;Highly Urban/ Urban;7;dev_integral;2022;3
+518;F;[100k€ et +];26-35 ans;[200-300k€[;Non;0;Masters;Commercial;Panel Truck;yes;11;Highly Urban/ Urban;0;dev_express;2022;3
+519;M;Non renseigné;26-35 ans;[0-100k€[;Non;0;PhD;Private;Minivan;yes;22;Highly Urban/ Urban;0;dev_integral;2022;2
+520;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Bachelors;Commercial;SUV;no;10;Highly Urban/ Urban;4;dev_premium;2022;4
+521;M;[40-60k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;2
+522;F;[20-40k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;SUV;no;8;Highly Urban/ Urban;2;dev_integral;2022;2
+523;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;1;High School;Commercial;Minivan;no;4;Highly Rural/ Rural;0;dev_integral;2022;4
+524;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;;Highly Urban/ Urban;3;dev_express;2022;5
+525;F;[20-40k€[;66 ans et +;Non renseigné;Non;0;High School;Private;SUV;no;7;Highly Urban/ Urban;5;dev_express;2022;4
+526;F;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_premium;2022;5
+527;M;Non renseigné;26-35 ans;[200-300k€[;Non;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;0;dev_express;2022;2
+528;F;[40-60k€[;56-65 ans;[100-200k€[;Oui;4;Bachelors;Private;SUV;no;6;Highly Urban/ Urban;9;dev_integral;2022;5
+529;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Pickup;no;4;Highly Rural/ Rural;0;dev_integral;2022;2
+530;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Private;Sports Car;no;;Highly Urban/ Urban;0;dev_express;2022;5
+531;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Minivan;no;9;Highly Urban/ Urban;0;dev_express;2022;5
+532;M;[20-40k€[;46-55 ans;[100-200k€[;Oui;0;High School;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;4;dev_express;2022;3
+533;M;[40-60k€[;46-55 ans;[0-100k€[;Oui;1;High School;Commercial;Pickup;yes;8;Highly Rural/ Rural;2;dev_express;2022;3
+534;M;Non renseigné;66 ans et +;[200-300k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;3;dev_express;2022;3
+535;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Commercial;Pickup;yes;13;Highly Rural/ Rural;2;dev_premium;2022;5
+536;M;Non renseigné;36-45 ans;[200-300k€[;Oui;0;Bachelors;Private;Pickup;yes;9;Highly Urban/ Urban;3;dev_express;2022;4
+537;F;[40-60k€[;56-65 ans;[200-300k€[;Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;1;dev_express;2022;1
+538;F;Non renseigné;56-65 ans;[200-300k€[;Oui;0;Bachelors;Private;Minivan;yes;;Highly Rural/ Rural;2;dev_express;2022;1
+539;F;[0-20k€[;26-35 ans;[0-100k€[;Oui;0;High School;Private;Sports Car;no;8;Highly Rural/ Rural;2;dev_integral;2022;1
+540;F;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;1;dev_express;2022;5
+541;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Private;Pickup;no;15;Highly Urban/ Urban;2;dev_integral;2022;5
+542;F;[80-100k€[;18-25 ans;[0-100k€[;Oui;3;Masters;Private;Sports Car;no;18;Highly Urban/ Urban;7;dev_express;2022;3
+543;M;[60-80k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;12;Highly Urban/ Urban;2;dev_express;2022;2
+544;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Minivan;yes;17;Highly Rural/ Rural;0;dev_integral;2022;3
+545;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;2
+546;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;1;Masters;Commercial;Panel Truck;yes;14;Highly Rural/ Rural;0;dev_integral;2022;5
+547;M;[20-40k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;9;Highly Urban/ Urban;2;dev_integral;2022;2
+548;M;[20-40k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;3;dev_express;2022;4
+549;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;PhD;Private;Sports Car;no;9;Highly Urban/ Urban;0;dev_integral;2022;1
+550;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;SUV;no;12;Highly Urban/ Urban;3;dev_integral;2022;1
+551;F;[40-60k€[;26-35 ans;[100-200k€[;Oui;0;High School;Private;Pickup;yes;11;Highly Rural/ Rural;2;dev_premium;2022;2
+552;M;[60-80k€[;36-45 ans;[200-300k€[;Non;0;Masters;Private;SUV;no;18;Highly Urban/ Urban;0;dev_integral;2022;3
+553;M;Non renseigné;66 ans et +;[300k€ et +];Non;0;PhD;Private;Sports Car;no;20;Highly Urban/ Urban;0;dev_integral;2022;4
+554;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;SUV;no;9;Highly Urban/ Urban;4;dev_integral;2022;3
+555;M;[40-60k€[;36-45 ans;[0-100k€[;Non;0;High School;Commercial;SUV;no;5;Highly Urban/ Urban;0;dev_integral;2022;1
+556;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;1;Bachelors;Commercial;Pickup;no;7;Highly Urban/ Urban;1;dev_express;2022;3
+557;M;Non renseigné;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_express;2022;4
+558;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;Bachelors;Private;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;4
+559;F;[0-20k€[;56-65 ans;[100-200k€[;Non;0;Masters;Commercial;Panel Truck;yes;;Highly Urban/ Urban;0;dev_integral;2022;5
+560;M;[0-20k€[;66 ans et +;Non renseigné;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;4;dev_integral;2022;4
+561;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Minivan;yes;19;Highly Urban/ Urban;0;dev_express;2022;3
+562;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;10;Highly Urban/ Urban;0;dev_integral;2022;4
+563;M;[40-60k€[;26-35 ans;[0-100k€[;Non;0;Masters;Commercial;Van;yes;18;Highly Urban/ Urban;3;dev_integral;2022;3
+564;M;[20-40k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;1;dev_express;2022;5
+565;F;[0-20k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Van;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+566;M;[80-100k€[;18-25 ans;[200-300k€[;Oui;2;PhD;Private;SUV;no;16;Highly Urban/ Urban;4;dev_express;2022;5
+567;F;[0-20k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;0;dev_express;2022;5
+568;M;[0-20k€[;18-25 ans;[100-200k€[;Oui;1;High School;Private;Pickup;no;7;Highly Urban/ Urban;1;dev_integral;2022;2
+569;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;Pickup;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+570;M;[60-80k€[;26-35 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;13;Highly Urban/ Urban;4;dev_express;2022;5
+571;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;14;Highly Urban/ Urban;0;dev_premium;2022;3
+572;F;[80-100k€[;18-25 ans;[200-300k€[;Oui;0;Masters;Commercial;Panel Truck;yes;24;Highly Urban/ Urban;0;dev_premium;2022;4
+573;F;[0-20k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Commercial;Pickup;no;10;Highly Urban/ Urban;3;dev_express;2022;1
+574;F;[60-80k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;SUV;no;13;Highly Urban/ Urban;4;dev_express;2022;3
+575;F;[0-20k€[;18-25 ans;[100-200k€[;Non;0;Bachelors;Private;Pickup;yes;17;Highly Rural/ Rural;0;dev_express;2022;5
+576;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Van;yes;8;Highly Urban/ Urban;4;dev_integral;2022;5
+577;F;[60-80k€[;56-65 ans;[0-100k€[;Non;0;Masters;Private;Pickup;yes;15;Highly Urban/ Urban;0;dev_integral;2022;5
+578;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;Minivan;no;10;Highly Urban/ Urban;1;dev_express;2022;5
+579;M;[0-20k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;3;dev_integral;2022;4
+580;M;[80-100k€[;36-45 ans;[200-300k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;8;dev_integral;2022;5
+581;M;[20-40k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;2;dev_premium;2022;4
+582;M;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Panel Truck;yes;10;Highly Urban/ Urban;0;dev_express;2022;1
+583;M;[60-80k€[;46-55 ans;[200-300k€[;Oui;0;Bachelors;Private;Minivan;yes;13;Highly Urban/ Urban;1;dev_express;2022;4
+584;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Minivan;yes;7;Highly Rural/ Rural;0;dev_integral;2022;2
+585;F;[80-100k€[;36-45 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;1
+586;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;2;dev_integral;2022;1
+587;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;2;Bachelors;Private;SUV;no;5;Highly Urban/ Urban;1;dev_premium;2022;5
+588;M;Non renseigné;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;10;Highly Rural/ Rural;0;dev_premium;2022;3
+589;M;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;no;3;Highly Urban/ Urban;5;dev_integral;2022;2
+590;M;Non renseigné;26-35 ans;[0-100k€[;Oui;2;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;4
+591;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;0;dev_express;2022;4
+592;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;yes;10;Highly Urban/ Urban;5;dev_integral;2022;5
+593;M;[100k€ et +];18-25 ans;[0-100k€[;Non;0;Masters;Private;Van;yes;;Highly Urban/ Urban;6;dev_express;2022;1
+594;M;[80-100k€[;18-25 ans;[200-300k€[;Oui;0;Masters;Private;SUV;no;14;Highly Urban/ Urban;0;dev_integral;2022;4
+595;F;[40-60k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;SUV;no;6;Highly Urban/ Urban;0;dev_integral;2022;4
+596;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Sports Car;no;19;Highly Urban/ Urban;1;dev_express;2022;1
+597;M;[0-20k€[;36-45 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;6;Highly Rural/ Rural;2;dev_integral;2022;2
+598;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;Minivan;yes;14;Highly Urban/ Urban;2;dev_integral;2022;3
+599;M;[0-20k€[;56-65 ans;Non renseigné;Non;0;Masters;Private;Sports Car;no;20;Highly Rural/ Rural;2;dev_premium;2022;2
+600;F;[80-100k€[;26-35 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Pickup;yes;7;Highly Urban/ Urban;7;dev_integral;2022;2
+601;M;Non renseigné;56-65 ans;[100-200k€[;Oui;1;High School;Commercial;Pickup;yes;1;Highly Rural/ Rural;2;dev_premium;2022;3
+602;M;[60-80k€[;56-65 ans;[200-300k€[;Oui;1;Bachelors;Commercial;SUV;no;13;Highly Urban/ Urban;1;dev_express;2022;1
+603;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;2;Bachelors;Private;Minivan;no;13;Highly Urban/ Urban;0;dev_integral;2022;3
+604;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Commercial;Panel Truck;yes;6;Highly Urban/ Urban;0;dev_express;2022;5
+605;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;SUV;no;1;Highly Urban/ Urban;3;dev_premium;2022;1
+606;M;Non renseigné;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;7;Highly Rural/ Rural;0;dev_premium;2022;5
+607;F;[60-80k€[;56-65 ans;[200-300k€[;Oui;0;Masters;Private;Minivan;yes;15;Highly Urban/ Urban;1;dev_integral;2022;2
+608;M;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Masters;Commercial;Van;yes;13;Highly Urban/ Urban;0;dev_premium;2022;4
+609;M;[60-80k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;Minivan;no;7;Highly Urban/ Urban;2;dev_integral;2022;2
+610;F;[20-40k€[;18-25 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;7;Highly Rural/ Rural;0;dev_express;2022;5
+611;M;[80-100k€[;56-65 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;7;Highly Urban/ Urban;0;dev_integral;2022;3
+612;M;[100k€ et +];18-25 ans;[0-100k€[;Oui;0;Masters;Private;Minivan;yes;16;Highly Urban/ Urban;0;dev_integral;2022;2
+613;F;[80-100k€[;26-35 ans;[200-300k€[;Non;0;PhD;Private;SUV;no;15;Highly Rural/ Rural;0;dev_premium;2022;1
+614;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;no;7;Highly Urban/ Urban;0;dev_premium;2022;2
+615;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Private;Van;yes;18;Highly Urban/ Urban;0;dev_integral;2022;4
+616;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Masters;Private;Sports Car;no;21;Highly Urban/ Urban;4;dev_express;2022;3
+617;F;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;13;Highly Rural/ Rural;1;dev_integral;2022;1
+618;M;[20-40k€[;46-55 ans;[0-100k€[;Oui;1;Masters;Private;Sports Car;no;11;Highly Urban/ Urban;0;dev_integral;2022;3
+619;F;[40-60k€[;18-25 ans;Non renseigné;Non;0;Bachelors;Commercial;Sports Car;no;;Highly Urban/ Urban;2;dev_integral;2022;2
+620;F;[80-100k€[;26-35 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;;Highly Rural/ Rural;2;dev_express;2022;4
+621;M;Non renseigné;66 ans et +;[200-300k€[;Oui;0;Bachelors;Private;Minivan;yes;5;Highly Urban/ Urban;3;dev_integral;2022;5
+622;F;[100k€ et +];18-25 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;17;Highly Rural/ Rural;0;dev_express;2022;1
+623;M;[80-100k€[;18-25 ans;[0-100k€[;Non;0;PhD;Private;Sports Car;no;14;Highly Urban/ Urban;3;dev_express;2022;3
+624;M;[100k€ et +];18-25 ans;[200-300k€[;Non;0;Bachelors;Private;Pickup;no;10;Highly Urban/ Urban;0;dev_integral;2022;5
+625;M;[40-60k€[;18-25 ans;[100-200k€[;Non;0;Bachelors;Commercial;Sports Car;no;11;Highly Urban/ Urban;1;dev_integral;2022;4
+626;M;[40-60k€[;18-25 ans;[100-200k€[;Non;0;Masters;Private;Van;no;18;Highly Urban/ Urban;0;dev_integral;2022;4
+627;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Pickup;no;1;Highly Rural/ Rural;3;dev_premium;2022;2
+628;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;High School;Private;Minivan;no;11;Highly Urban/ Urban;2;dev_express;2022;4
+629;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;13;Highly Urban/ Urban;0;dev_express;2022;4
+630;M;[80-100k€[;36-45 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;yes;9;Highly Urban/ Urban;0;dev_premium;2022;4
+631;M;[40-60k€[;36-45 ans;[200-300k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;4;dev_integral;2022;4
+632;M;[40-60k€[;18-25 ans;Non renseigné;Non;0;Masters;Private;Pickup;yes;8;Highly Urban/ Urban;0;dev_integral;2022;3
+633;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Private;Minivan;yes;15;Highly Urban/ Urban;1;dev_integral;2022;3
+634;F;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Sports Car;no;8;Highly Urban/ Urban;2;dev_integral;2022;4
+635;F;[80-100k€[;18-25 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Van;no;7;Highly Urban/ Urban;1;dev_express;2022;3
+636;F;[60-80k€[;18-25 ans;Non renseigné;Oui;2;Masters;Commercial;Pickup;no;10;Highly Urban/ Urban;4;dev_integral;2022;2
+637;F;[80-100k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;no;;Highly Rural/ Rural;0;dev_integral;2022;2
+638;F;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;2
+639;F;[60-80k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;2;dev_express;2022;3
+640;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;1;dev_premium;2022;4
+641;M;[0-20k€[;66 ans et +;Non renseigné;Oui;1;High School;Private;Sports Car;no;1;Highly Urban/ Urban;4;dev_premium;2022;2
+642;F;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;7;Highly Urban/ Urban;0;dev_integral;2022;3
+643;F;[20-40k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;1
+644;M;[0-20k€[;46-55 ans;[0-100k€[;Oui;1;High School;Private;Minivan;yes;7;Highly Rural/ Rural;2;dev_integral;2022;5
+645;F;[100k€ et +];46-55 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;17;Highly Urban/ Urban;6;dev_premium;2022;4
+646;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;2
+647;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;PhD;Private;Minivan;no;25;Highly Urban/ Urban;0;dev_express;2022;3
+648;M;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;9;Highly Rural/ Rural;1;dev_integral;2022;5
+649;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Masters;Commercial;Pickup;no;16;Highly Urban/ Urban;0;dev_integral;2022;2
+650;F;[80-100k€[;26-35 ans;[200-300k€[;Oui;0;PhD;Private;Sports Car;no;;Highly Urban/ Urban;0;dev_integral;2022;3
+651;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Commercial;SUV;no;8;Highly Rural/ Rural;1;dev_premium;2022;2
+652;F;[40-60k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+653;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Minivan;no;1;Highly Urban/ Urban;6;dev_integral;2022;1
+654;F;[100k€ et +];36-45 ans;[300k€ et +];Oui;1;Masters;Commercial;Panel Truck;no;18;Highly Urban/ Urban;0;dev_vip;2022;1
+655;M;[40-60k€[;46-55 ans;[200-300k€[;Oui;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+656;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;1
+657;M;[20-40k€[;46-55 ans;[100-200k€[;Oui;1;High School;Commercial;Van;yes;1;Highly Urban/ Urban;1;dev_integral;2022;5
+658;F;Non renseigné;66 ans et +;[100-200k€[;Oui;1;High School;Private;SUV;no;6;Highly Rural/ Rural;2;dev_integral;2022;1
+659;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Minivan;yes;11;Highly Urban/ Urban;1;dev_integral;2022;1
+660;F;[20-40k€[;66 ans et +;Non renseigné;Non;0;High School;Commercial;Pickup;no;4;Highly Urban/ Urban;1;dev_premium;2022;4
+661;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;yes;14;Highly Rural/ Rural;4;dev_integral;2022;3
+662;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Van;no;22;Highly Rural/ Rural;2;dev_vip;2022;5
+663;M;[60-80k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;Minivan;no;16;Highly Urban/ Urban;5;dev_premium;2022;2
+664;M;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;Sports Car;no;6;Highly Urban/ Urban;0;dev_integral;2022;3
+665;M;[100k€ et +];36-45 ans;[300k€ et +];Oui;1;Masters;Commercial;Pickup;yes;18;Highly Urban/ Urban;4;dev_integral;2022;4
+666;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;1;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;1
+667;M;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;yes;12;Highly Urban/ Urban;0;dev_integral;2022;3
+668;F;[40-60k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;no;13;Highly Urban/ Urban;4;dev_integral;2022;4
+669;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;2;dev_integral;2022;1
+670;M;[100k€ et +];18-25 ans;[300k€ et +];Oui;2;Masters;Private;SUV;no;15;Highly Urban/ Urban;4;dev_integral;2022;4
+671;F;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;8;Highly Rural/ Rural;3;dev_express;2022;5
+672;M;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;1;dev_integral;2022;2
+673;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;High School;Private;Pickup;no;1;Highly Rural/ Rural;1;dev_express;2022;4
+674;F;[40-60k€[;36-45 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;no;6;Highly Urban/ Urban;1;dev_integral;2022;2
+675;M;[20-40k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;Minivan;yes;1;Highly Rural/ Rural;0;dev_express;2022;1
+676;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;0;Masters;Commercial;Pickup;no;16;Highly Urban/ Urban;4;dev_integral;2022;3
+677;F;[60-80k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Commercial;SUV;no;11;Highly Urban/ Urban;5;dev_integral;2022;5
+678;F;[40-60k€[;26-35 ans;[200-300k€[;Non;0;Masters;Private;Minivan;yes;15;Highly Urban/ Urban;5;dev_integral;2022;1
+679;M;[60-80k€[;66 ans et +;[0-100k€[;Oui;2;High School;Commercial;SUV;no;1;Highly Urban/ Urban;3;dev_integral;2022;3
+680;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;0;dev_integral;2022;3
+681;F;[20-40k€[;18-25 ans;[0-100k€[;Oui;1;High School;Commercial;Van;no;5;Highly Urban/ Urban;1;dev_express;2022;1
+682;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Bachelors;Commercial;Van;yes;5;Highly Urban/ Urban;0;dev_premium;2022;5
+683;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;8;Highly Rural/ Rural;0;dev_express;2022;1
+684;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_premium;2022;1
+685;F;[20-40k€[;26-35 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;6;Highly Urban/ Urban;1;dev_integral;2022;4
+686;F;[80-100k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;11;Highly Urban/ Urban;0;dev_express;2022;3
+687;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Bachelors;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_express;2022;3
+688;M;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;Van;yes;8;Highly Rural/ Rural;2;dev_integral;2022;2
+689;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;3;Highly Urban/ Urban;0;dev_express;2022;3
+690;F;[0-20k€[;26-35 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Pickup;yes;5;Highly Urban/ Urban;0;dev_premium;2022;1
+691;M;[20-40k€[;36-45 ans;[0-100k€[;Non;0;PhD;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_premium;2022;4
+692;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Minivan;no;20;Highly Urban/ Urban;0;dev_integral;2022;5
+693;F;[40-60k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;Pickup;yes;8;Highly Urban/ Urban;4;dev_premium;2022;3
+694;F;[80-100k€[;36-45 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;8;Highly Urban/ Urban;1;dev_express;2022;5
+695;F;[20-40k€[;46-55 ans;[200-300k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;2;dev_express;2022;5
+696;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;12;Highly Urban/ Urban;2;dev_express;2022;5
+697;M;[40-60k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;0;dev_express;2022;4
+698;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;10;Highly Rural/ Rural;1;dev_express;2022;5
+699;M;[40-60k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;SUV;no;12;Highly Urban/ Urban;1;dev_integral;2022;2
+700;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;6;dev_express;2022;3
+701;M;[20-40k€[;56-65 ans;[0-100k€[;Oui;2;High School;Private;SUV;no;5;Highly Rural/ Rural;0;dev_integral;2022;5
+702;F;[40-60k€[;36-45 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;yes;9;Highly Rural/ Rural;0;dev_integral;2022;2
+703;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Panel Truck;no;5;Highly Urban/ Urban;5;dev_vip;2022;1
+704;F;[0-20k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;7;Highly Urban/ Urban;3;dev_premium;2022;5
+705;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;5;Highly Urban/ Urban;0;dev_express;2022;2
+706;F;Non renseigné;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Pickup;yes;3;Highly Urban/ Urban;6;dev_express;2022;1
+707;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;1;Highly Rural/ Rural;1;dev_express;2022;3
+708;F;[60-80k€[;18-25 ans;[100-200k€[;Oui;2;Masters;Private;Van;yes;;Highly Urban/ Urban;1;dev_express;2022;5
+709;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_express;2022;5
+710;F;[40-60k€[;46-55 ans;[100-200k€[;Non;0;Masters;Commercial;Van;yes;21;Highly Urban/ Urban;3;dev_integral;2022;5
+711;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;4
+712;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Masters;Private;Sports Car;no;10;Highly Urban/ Urban;0;dev_express;2022;3
+713;M;Non renseigné;66 ans et +;Non renseigné;Non;0;Bachelors;Commercial;Panel Truck;yes;;Highly Urban/ Urban;1;dev_integral;2022;2
+714;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;1;High School;Commercial;SUV;no;7;Highly Urban/ Urban;0;dev_premium;2022;3
+715;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Masters;Private;Van;no;1;Highly Urban/ Urban;0;dev_express;2022;1
+716;M;Non renseigné;66 ans et +;[0-100k€[;Oui;2;Bachelors;Commercial;Sports Car;no;1;Highly Urban/ Urban;2;dev_integral;2022;2
+717;M;[80-100k€[;18-25 ans;[300k€ et +];Non;0;PhD;Private;Pickup;no;17;Highly Urban/ Urban;0;dev_premium;2022;1
+718;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;no;9;Highly Urban/ Urban;0;dev_integral;2022;2
+719;F;[80-100k€[;18-25 ans;[200-300k€[;Oui;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+720;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Masters;Private;Sports Car;no;11;Highly Urban/ Urban;0;dev_integral;2022;4
+721;M;[0-20k€[;56-65 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;9;Highly Rural/ Rural;0;dev_express;2022;3
+722;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;5;Highly Urban/ Urban;0;dev_express;2022;5
+723;M;Non renseigné;46-55 ans;[100-200k€[;Oui;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;2;dev_express;2022;3
+724;M;[0-20k€[;56-65 ans;Non renseigné;Oui;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;2;dev_express;2022;2
+725;F;[40-60k€[;18-25 ans;[200-300k€[;Non;0;High School;Commercial;Van;no;11;Highly Urban/ Urban;8;dev_integral;2022;4
+726;M;Non renseigné;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Van;no;9;Highly Urban/ Urban;0;dev_integral;2022;5
+727;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;1;High School;Commercial;SUV;no;6;Highly Urban/ Urban;4;dev_express;2022;4
+728;F;[40-60k€[;18-25 ans;[200-300k€[;Non;0;Masters;Commercial;Pickup;no;17;Highly Urban/ Urban;0;dev_express;2022;2
+729;F;[40-60k€[;26-35 ans;[200-300k€[;Non;0;High School;Commercial;Sports Car;no;9;Highly Urban/ Urban;3;dev_integral;2022;4
+730;M;[20-40k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Pickup;no;3;Highly Rural/ Rural;0;dev_integral;2022;4
+731;M;Non renseigné;66 ans et +;[100-200k€[;Oui;0;High School;Private;Minivan;yes;7;Highly Urban/ Urban;4;dev_integral;2022;3
+732;M;[60-80k€[;36-45 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;14;Highly Urban/ Urban;4;dev_integral;2022;2
+733;F;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;High School;Private;Minivan;no;;Highly Urban/ Urban;0;dev_premium;2022;3
+734;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;Bachelors;Commercial;Van;no;10;Highly Urban/ Urban;3;dev_integral;2022;4
+735;M;Non renseigné;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_integral;2022;3
+736;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+737;F;[0-20k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;6;dev_express;2022;2
+738;M;[80-100k€[;46-55 ans;[200-300k€[;Oui;1;Bachelors;Commercial;Minivan;yes;6;Highly Urban/ Urban;0;dev_integral;2022;4
+739;F;[40-60k€[;56-65 ans;[200-300k€[;Non;0;High School;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;4;dev_express;2022;4
+740;M;[40-60k€[;18-25 ans;[100-200k€[;Non;0;Masters;Private;SUV;no;1;Highly Urban/ Urban;0;dev_premium;2022;1
+741;F;[100k€ et +];56-65 ans;[0-100k€[;Oui;0;PhD;Private;SUV;no;14;Highly Urban/ Urban;3;dev_integral;2022;5
+742;M;[80-100k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Private;Van;yes;9;Highly Urban/ Urban;2;dev_premium;2022;5
+743;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;3
+744;M;[60-80k€[;56-65 ans;[200-300k€[;Oui;1;High School;Private;Van;no;10;Highly Urban/ Urban;3;dev_integral;2022;2
+745;M;[80-100k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Minivan;no;9;Highly Rural/ Rural;3;dev_express;2022;3
+746;M;[20-40k€[;46-55 ans;[200-300k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;0;dev_integral;2022;1
+747;M;[40-60k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;yes;8;Highly Urban/ Urban;0;dev_express;2022;3
+748;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;12;Highly Rural/ Rural;0;dev_integral;2022;4
+749;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;PhD;Private;Minivan;no;14;Highly Urban/ Urban;1;dev_express;2022;5
+750;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;SUV;no;5;Highly Urban/ Urban;5;dev_express;2022;3
+751;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Bachelors;Commercial;SUV;no;8;Highly Urban/ Urban;0;dev_integral;2022;3
+752;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;1;High School;Commercial;Pickup;no;9;Highly Urban/ Urban;3;dev_integral;2022;5
+753;M;[20-40k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;SUV;no;3;Highly Urban/ Urban;4;dev_express;2022;4
+754;F;[40-60k€[;26-35 ans;[200-300k€[;Non;0;Masters;Private;Minivan;yes;20;Highly Urban/ Urban;0;dev_express;2022;3
+755;M;[100k€ et +];46-55 ans;Non renseigné;Non;0;PhD;Commercial;Panel Truck;yes;9;Highly Urban/ Urban;1;dev_integral;2022;3
+756;M;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;Pickup;no;6;Highly Urban/ Urban;2;dev_integral;2022;1
+757;F;[20-40k€[;46-55 ans;[0-100k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;7;dev_express;2022;4
+758;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;8;Highly Urban/ Urban;1;dev_premium;2022;4
+759;F;[60-80k€[;26-35 ans;[200-300k€[;Non;0;Masters;Private;Sports Car;yes;10;Highly Urban/ Urban;1;dev_integral;2022;1
+760;M;[100k€ et +];18-25 ans;[200-300k€[;Oui;0;PhD;Private;Minivan;no;16;Highly Urban/ Urban;2;dev_integral;2022;1
+761;F;[100k€ et +];36-45 ans;[200-300k€[;Non;0;PhD;Private;SUV;no;11;Highly Urban/ Urban;2;dev_integral;2022;3
+762;F;[80-100k€[;46-55 ans;[200-300k€[;Non;0;PhD;Private;SUV;yes;17;Highly Urban/ Urban;0;dev_integral;2022;5
+763;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;2;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;2;dev_express;2022;4
+764;F;[20-40k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;8;Highly Urban/ Urban;0;dev_premium;2022;5
+765;M;[80-100k€[;18-25 ans;[200-300k€[;Oui;0;High School;Commercial;Pickup;yes;10;Highly Urban/ Urban;0;dev_integral;2022;1
+766;M;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;2;dev_express;2022;2
+767;F;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Masters;Private;Pickup;no;10;Highly Urban/ Urban;2;dev_integral;2022;1
+768;M;[0-20k€[;66 ans et +;Non renseigné;Oui;1;High School;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+769;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Commercial;Pickup;no;7;Highly Rural/ Rural;1;dev_integral;2022;2
+770;M;[60-80k€[;46-55 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;14;Highly Urban/ Urban;2;dev_integral;2022;4
+771;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Masters;Private;SUV;no;5;Highly Urban/ Urban;4;dev_integral;2022;5
+772;M;[40-60k€[;26-35 ans;[200-300k€[;Non;0;High School;Commercial;Minivan;yes;1;Highly Urban/ Urban;1;dev_integral;2022;5
+773;F;[60-80k€[;46-55 ans;Non renseigné;Non;0;Bachelors;Private;Minivan;yes;9;Highly Urban/ Urban;0;dev_integral;2022;3
+774;M;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Masters;Commercial;Pickup;no;16;Highly Urban/ Urban;3;dev_express;2022;1
+775;M;[40-60k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Commercial;Van;yes;9;Highly Urban/ Urban;2;dev_integral;2022;4
+776;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;SUV;no;16;Highly Urban/ Urban;2;dev_integral;2022;1
+777;M;[40-60k€[;56-65 ans;Non renseigné;Non;0;Bachelors;Commercial;Pickup;no;19;Highly Urban/ Urban;0;dev_integral;2022;5
+778;M;[40-60k€[;56-65 ans;Non renseigné;Non;0;Bachelors;Commercial;Pickup;no;4;Highly Urban/ Urban;4;dev_integral;2022;2
+779;F;[80-100k€[;26-35 ans;[200-300k€[;Non;0;Masters;Commercial;Panel Truck;no;17;Highly Urban/ Urban;0;dev_integral;2022;2
+780;M;Non renseigné;56-65 ans;[300k€ et +];Oui;0;Masters;Commercial;Panel Truck;no;12;Highly Urban/ Urban;0;dev_express;2022;5
+781;F;[100k€ et +];36-45 ans;[300k€ et +];Oui;0;Bachelors;Commercial;SUV;no;1;Highly Rural/ Rural;1;dev_integral;2022;1
+782;M;[60-80k€[;56-65 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;16;Highly Rural/ Rural;1;dev_premium;2022;1
+783;F;[80-100k€[;18-25 ans;[200-300k€[;Oui;2;Masters;Private;SUV;no;22;Highly Urban/ Urban;3;dev_integral;2022;1
+784;M;[100k€ et +];36-45 ans;[300k€ et +];Non;0;PhD;Private;Minivan;yes;12;Highly Urban/ Urban;2;dev_integral;2022;4
+785;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;1;dev_premium;2022;1
+786;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;no;11;Highly Urban/ Urban;1;dev_integral;2022;1
+787;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;1;Highly Rural/ Rural;0;dev_premium;2022;4
+788;M;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Masters;Private;Pickup;yes;15;Highly Urban/ Urban;3;dev_integral;2022;3
+789;M;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;16;Highly Urban/ Urban;0;dev_express;2022;4
+790;F;[60-80k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_integral;2022;3
+791;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;4;dev_integral;2022;3
+792;M;[40-60k€[;56-65 ans;[0-100k€[;Non;0;Masters;Commercial;Pickup;no;17;Highly Urban/ Urban;1;dev_integral;2022;3
+793;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Commercial;Van;yes;13;Highly Urban/ Urban;0;dev_integral;2022;1
+794;M;Non renseigné;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;SUV;no;7;Highly Urban/ Urban;1;dev_express;2022;2
+795;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;1;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;0;dev_premium;2022;2
+796;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Sports Car;no;1;Highly Urban/ Urban;0;dev_express;2022;3
+797;M;[40-60k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;yes;12;Highly Urban/ Urban;0;dev_express;2022;1
+798;F;[0-20k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;4
+799;F;[100k€ et +];56-65 ans;[300k€ et +];Oui;0;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_integral;2022;4
+800;M;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;Pickup;no;13;Highly Urban/ Urban;0;dev_integral;2022;3
+801;F;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;9;Highly Rural/ Rural;0;dev_express;2022;1
+802;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_integral;2022;2
+803;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Sports Car;no;8;Highly Urban/ Urban;7;dev_integral;2022;5
+804;F;Non renseigné;18-25 ans;[100-200k€[;Non;0;High School;Private;Van;no;1;Highly Urban/ Urban;4;dev_express;2022;3
+805;F;[0-20k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Pickup;no;1;Highly Urban/ Urban;1;dev_integral;2022;3
+806;M;Non renseigné;18-25 ans;[0-100k€[;Oui;0;High School;Commercial;SUV;no;10;Highly Urban/ Urban;0;dev_premium;2022;2
+807;F;Non renseigné;56-65 ans;[300k€ et +];Non;0;PhD;Private;SUV;no;16;Highly Urban/ Urban;0;dev_integral;2022;1
+808;M;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;Panel Truck;yes;11;Highly Urban/ Urban;6;dev_express;2022;5
+809;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;PhD;Private;SUV;no;18;Highly Urban/ Urban;2;dev_express;2022;4
+810;M;[0-20k€[;56-65 ans;Non renseigné;Oui;0;Bachelors;Commercial;SUV;no;5;Highly Rural/ Rural;2;dev_integral;2022;1
+811;M;[60-80k€[;46-55 ans;Non renseigné;Non;0;Bachelors;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;0;dev_integral;2022;5
+812;F;[60-80k€[;36-45 ans;[200-300k€[;Non;0;Masters;Commercial;Panel Truck;yes;15;Highly Urban/ Urban;0;dev_express;2022;3
+813;F;[40-60k€[;66 ans et +;[0-100k€[;Oui;0;Bachelors;Private;Minivan;no;3;Highly Urban/ Urban;1;dev_integral;2022;3
+814;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;Bachelors;Private;Pickup;yes;7;Highly Urban/ Urban;0;dev_integral;2022;3
+815;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Private;SUV;no;5;Highly Rural/ Rural;4;dev_express;2022;1
+816;F;[60-80k€[;56-65 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;22;Highly Urban/ Urban;0;dev_integral;2022;4
+817;M;[80-100k€[;26-35 ans;[200-300k€[;Non;0;PhD;Commercial;Pickup;no;21;Highly Urban/ Urban;1;dev_premium;2022;3
+818;M;[80-100k€[;18-25 ans;[200-300k€[;Oui;1;Masters;Commercial;Van;yes;14;Highly Urban/ Urban;0;dev_premium;2022;4
+819;F;[20-40k€[;56-65 ans;[0-100k€[;Oui;3;High School;Private;Pickup;no;1;Highly Urban/ Urban;5;dev_integral;2022;2
+820;M;[0-20k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Minivan;yes;10;Highly Urban/ Urban;6;dev_integral;2022;4
+821;F;[80-100k€[;56-65 ans;[0-100k€[;Non;0;Masters;Private;Van;no;11;Highly Urban/ Urban;4;dev_express;2022;3
+822;F;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;3;dev_express;2022;1
+823;F;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;Bachelors;Commercial;SUV;no;7;Highly Urban/ Urban;1;dev_express;2022;1
+824;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;8;dev_integral;2022;1
+825;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;9;dev_integral;2022;4
+826;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Private;SUV;no;17;Highly Urban/ Urban;0;dev_express;2022;3
+827;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Commercial;Van;no;8;Highly Urban/ Urban;4;dev_premium;2022;1
+828;F;Non renseigné;18-25 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;3;dev_express;2022;2
+829;F;[80-100k€[;56-65 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+830;M;[40-60k€[;56-65 ans;[200-300k€[;Non;0;Masters;Commercial;Van;yes;10;Highly Urban/ Urban;0;dev_express;2022;4
+831;F;[20-40k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;1;dev_integral;2022;2
+832;M;[60-80k€[;66 ans et +;[0-100k€[;Oui;3;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;2;dev_integral;2022;4
+833;F;[20-40k€[;36-45 ans;[0-100k€[;Non;0;High School;Commercial;Pickup;no;;Highly Rural/ Rural;3;dev_express;2022;5
+834;F;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_integral;2022;1
+835;M;Non renseigné;36-45 ans;Non renseigné;Non;0;PhD;Private;SUV;no;7;Highly Urban/ Urban;3;dev_express;2022;5
+836;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;4;dev_premium;2022;5
+837;F;[80-100k€[;56-65 ans;[0-100k€[;Non;0;PhD;Commercial;Van;yes;17;Highly Urban/ Urban;4;dev_express;2022;4
+838;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;SUV;no;18;Highly Urban/ Urban;7;dev_integral;2022;1
+839;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Private;Pickup;no;9;Highly Urban/ Urban;0;dev_premium;2022;2
+840;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;High School;Commercial;Van;yes;1;Highly Urban/ Urban;4;dev_premium;2022;5
+841;F;[20-40k€[;36-45 ans;[0-100k€[;Oui;1;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_vip;2022;3
+842;F;[80-100k€[;18-25 ans;Non renseigné;Non;0;Masters;Commercial;Panel Truck;yes;10;Highly Urban/ Urban;0;dev_express;2022;4
+843;M;[20-40k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;4;Highly Rural/ Rural;4;dev_integral;2022;5
+844;F;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Panel Truck;yes;6;Highly Urban/ Urban;4;dev_integral;2022;5
+845;F;[100k€ et +];18-25 ans;[0-100k€[;Oui;1;High School;Commercial;Pickup;no;7;Highly Rural/ Rural;0;dev_integral;2022;3
+846;F;[100k€ et +];36-45 ans;[0-100k€[;Non;0;PhD;Commercial;Panel Truck;yes;12;Highly Urban/ Urban;1;dev_integral;2022;5
+847;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;Van;no;6;Highly Urban/ Urban;0;dev_express;2022;5
+848;F;[100k€ et +];66 ans et +;[0-100k€[;Oui;0;PhD;Private;SUV;no;13;Highly Urban/ Urban;0;dev_premium;2022;5
+849;M;[40-60k€[;56-65 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;no;10;Highly Urban/ Urban;2;dev_premium;2022;4
+850;F;[40-60k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;SUV;no;13;Highly Urban/ Urban;6;dev_premium;2022;3
+851;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;17;Highly Urban/ Urban;0;dev_integral;2022;4
+852;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Commercial;Pickup;no;9;Highly Urban/ Urban;0;dev_premium;2022;1
+853;F;Non renseigné;18-25 ans;Non renseigné;Non;0;High School;Commercial;SUV;no;9;Highly Urban/ Urban;4;dev_vip;2022;3
+854;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Sports Car;no;12;Highly Urban/ Urban;3;dev_express;2022;1
+855;F;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;Bachelors;Private;Sports Car;no;6;Highly Urban/ Urban;0;dev_integral;2022;4
+856;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;SUV;no;;Highly Urban/ Urban;4;dev_premium;2022;2
+857;M;[40-60k€[;66 ans et +;[0-100k€[;Oui;0;High School;Commercial;Panel Truck;yes;8;Highly Urban/ Urban;2;dev_integral;2022;4
+858;M;[100k€ et +];36-45 ans;[200-300k€[;Oui;1;High School;Private;SUV;no;6;Highly Rural/ Rural;4;dev_premium;2022;1
+859;F;[100k€ et +];36-45 ans;[0-100k€[;Non;0;PhD;Commercial;Panel Truck;no;12;Highly Urban/ Urban;5;dev_express;2022;1
+860;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Bachelors;Commercial;Van;no;13;Highly Urban/ Urban;4;dev_integral;2022;2
+861;F;[40-60k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;4
+862;F;[20-40k€[;56-65 ans;[0-100k€[;Non;0;PhD;Private;Minivan;no;15;Highly Rural/ Rural;5;dev_integral;2022;2
+863;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;2;High School;Private;SUV;no;5;Highly Urban/ Urban;0;dev_express;2022;5
+864;M;[20-40k€[;36-45 ans;[0-100k€[;Non;0;High School;Private;Pickup;no;1;Highly Urban/ Urban;2;dev_express;2022;2
+865;F;[100k€ et +];18-25 ans;[0-100k€[;Non;0;Masters;Private;Minivan;yes;16;Highly Urban/ Urban;1;dev_premium;2022;2
+866;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Private;Pickup;yes;9;Highly Urban/ Urban;3;dev_integral;2022;1
+867;M;[60-80k€[;46-55 ans;Non renseigné;Non;0;Bachelors;Private;SUV;no;8;Highly Urban/ Urban;0;dev_express;2022;5
+868;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;SUV;no;;Highly Urban/ Urban;3;dev_premium;2022;1
+869;M;[40-60k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;Van;no;7;Highly Urban/ Urban;0;dev_integral;2022;1
+870;M;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;Pickup;no;7;Highly Urban/ Urban;4;dev_integral;2022;3
+871;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;Masters;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_integral;2022;3
+872;M;[20-40k€[;56-65 ans;Non renseigné;Non;0;High School;Commercial;SUV;no;7;Highly Urban/ Urban;0;dev_integral;2022;3
+873;M;[60-80k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;SUV;yes;13;Highly Urban/ Urban;0;dev_integral;2022;5
+874;F;[40-60k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;12;Highly Urban/ Urban;0;dev_express;2022;2
+875;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;yes;9;Highly Urban/ Urban;6;dev_premium;2022;4
+876;F;[80-100k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;7;Highly Urban/ Urban;1;dev_integral;2022;1
+877;M;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;Minivan;no;22;Highly Urban/ Urban;7;dev_integral;2022;3
+878;M;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Van;yes;1;Highly Urban/ Urban;3;dev_integral;2022;1
+879;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;High School;Private;Sports Car;no;;Highly Urban/ Urban;0;dev_integral;2022;5
+880;M;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;0;dev_express;2022;3
+881;M;[40-60k€[;46-55 ans;[100-200k€[;Oui;1;High School;Private;Sports Car;no;1;Highly Rural/ Rural;2;dev_express;2022;4
+882;M;[80-100k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;Pickup;yes;9;Highly Urban/ Urban;0;dev_integral;2022;5
+883;M;[40-60k€[;46-55 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;no;10;Highly Urban/ Urban;0;dev_express;2022;1
+884;F;[80-100k€[;46-55 ans;[300k€ et +];Non;0;Masters;Private;Minivan;yes;9;Highly Urban/ Urban;2;dev_express;2022;3
+885;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;11;Highly Rural/ Rural;0;dev_express;2022;1
+886;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;1;dev_express;2022;4
+887;F;Non renseigné;66 ans et +;[200-300k€[;Non;0;Masters;Commercial;Pickup;no;15;Highly Urban/ Urban;0;dev_express;2022;4
+888;M;[0-20k€[;56-65 ans;[0-100k€[;Non;0;High School;Commercial;Pickup;no;7;Highly Urban/ Urban;4;dev_premium;2022;2
+889;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;0;dev_integral;2022;2
+890;M;[0-20k€[;56-65 ans;[0-100k€[;Oui;0;High School;Private;Pickup;no;8;Highly Rural/ Rural;0;dev_express;2022;2
+891;M;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Pickup;no;9;Highly Urban/ Urban;1;dev_express;2022;3
+892;F;Non renseigné;26-35 ans;[0-100k€[;Non;0;High School;Private;SUV;no;7;Highly Rural/ Rural;2;dev_express;2022;1
+893;M;[40-60k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;14;Highly Urban/ Urban;2;dev_express;2022;5
+894;M;[20-40k€[;18-25 ans;[200-300k€[;Non;0;High School;Commercial;SUV;yes;1;Highly Urban/ Urban;0;dev_express;2022;3
+895;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;Masters;Commercial;Panel Truck;no;15;Highly Urban/ Urban;1;dev_express;2022;1
+896;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;Minivan;no;20;Highly Urban/ Urban;1;dev_express;2022;4
+897;F;[80-100k€[;18-25 ans;[0-100k€[;Oui;0;Masters;Commercial;Panel Truck;no;13;Highly Urban/ Urban;0;dev_premium;2022;2
+898;M;[40-60k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;Sports Car;no;9;Highly Rural/ Rural;4;dev_integral;2022;1
+899;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;Minivan;yes;19;Highly Urban/ Urban;0;dev_integral;2022;3
+900;M;[0-20k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Private;Sports Car;no;13;Highly Urban/ Urban;0;dev_premium;2022;5
+901;M;Non renseigné;36-45 ans;[200-300k€[;Non;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;4;dev_integral;2022;1
+902;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;Sports Car;yes;0;Highly Urban/ Urban;10;dev_express;2022;4
+903;F;[80-100k€[;26-35 ans;[300k€ et +];Non;0;Bachelors;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;5
+904;F;[40-60k€[;18-25 ans;[100-200k€[;Oui;1;High School;Commercial;Minivan;yes;10;Highly Urban/ Urban;0;dev_integral;2022;4
+905;M;[80-100k€[;26-35 ans;[200-300k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;4;dev_express;2022;2
+906;F;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_vip;2022;1
+907;M;[80-100k€[;36-45 ans;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;11;Highly Urban/ Urban;2;dev_express;2022;3
+908;F;[0-20k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;Pickup;no;6;Highly Urban/ Urban;0;dev_integral;2022;2
+909;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;2;High School;Commercial;SUV;no;8;Highly Rural/ Rural;0;dev_express;2022;2
+910;F;[100k€ et +];18-25 ans;[200-300k€[;Non;0;Masters;Commercial;Van;yes;;Highly Urban/ Urban;2;dev_integral;2022;1
+911;F;[60-80k€[;26-35 ans;[200-300k€[;Oui;1;Masters;Private;Pickup;yes;11;Highly Urban/ Urban;0;dev_express;2022;5
+912;M;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;2;dev_express;2022;2
+913;F;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Pickup;yes;1;Highly Urban/ Urban;0;dev_premium;2022;4
+914;F;[40-60k€[;46-55 ans;[0-100k€[;Non;0;High School;Commercial;SUV;no;8;Highly Rural/ Rural;0;dev_integral;2022;3
+915;F;[80-100k€[;18-25 ans;[200-300k€[;Non;0;Masters;Private;Sports Car;no;17;Highly Urban/ Urban;1;dev_express;2022;5
+916;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;0;High School;Commercial;SUV;no;8;Highly Urban/ Urban;3;dev_express;2022;1
+917;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Rural/ Rural;2;dev_integral;2022;2
+918;F;[100k€ et +];36-45 ans;[300k€ et +];Non;0;Bachelors;Commercial;Sports Car;no;6;Highly Urban/ Urban;1;dev_integral;2022;2
+919;M;[60-80k€[;46-55 ans;[0-100k€[;Oui;0;Bachelors;Private;Minivan;no;9;Highly Urban/ Urban;0;dev_integral;2022;1
+920;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;1;Bachelors;Private;Sports Car;no;14;Highly Urban/ Urban;4;dev_integral;2022;5
+921;M;[60-80k€[;66 ans et +;[0-100k€[;Non;0;High School;Commercial;SUV;no;11;Highly Urban/ Urban;0;dev_express;2022;5
+922;M;[60-80k€[;66 ans et +;[200-300k€[;Oui;1;Bachelors;Private;SUV;no;6;Highly Urban/ Urban;0;dev_integral;2022;2
+923;F;[0-20k€[;56-65 ans;[0-100k€[;Oui;1;High School;Private;Minivan;yes;;Highly Urban/ Urban;0;dev_express;2022;5
+924;F;[100k€ et +];66 ans et +;[0-100k€[;Oui;0;PhD;Commercial;Panel Truck;yes;7;Highly Urban/ Urban;0;dev_premium;2022;2
+925;F;[20-40k€[;18-25 ans;[100-200k€[;Oui;1;High School;Private;Minivan;yes;6;Highly Urban/ Urban;0;dev_express;2022;2
+926;M;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;1;dev_premium;2022;3
+927;F;[0-20k€[;46-55 ans;Non renseigné;Non;0;High School;Commercial;SUV;no;7;Highly Rural/ Rural;0;dev_express;2022;5
+928;F;[20-40k€[;46-55 ans;[0-100k€[;Oui;0;High School;Private;Sports Car;no;4;Highly Urban/ Urban;6;dev_integral;2022;3
+929;M;[0-20k€[;18-25 ans;[100-200k€[;Oui;0;High School;Commercial;SUV;no;10;Highly Urban/ Urban;4;dev_integral;2022;4
+930;M;[80-100k€[;66 ans et +;Non renseigné;Non;0;Bachelors;Commercial;Minivan;yes;7;Highly Urban/ Urban;11;dev_express;2022;4
+931;M;[40-60k€[;36-45 ans;[200-300k€[;Non;0;Masters;Commercial;Van;no;12;Highly Urban/ Urban;1;dev_premium;2022;4
+932;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Commercial;Panel Truck;no;1;Highly Rural/ Rural;0;dev_express;2022;4
+933;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Pickup;yes;10;Highly Rural/ Rural;2;dev_integral;2022;3
+934;F;[80-100k€[;46-55 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;6;Highly Urban/ Urban;0;dev_integral;2022;2
+935;F;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;3
+936;M;[80-100k€[;46-55 ans;[0-100k€[;Oui;1;Bachelors;Commercial;Minivan;no;1;Highly Urban/ Urban;4;dev_express;2022;2
+937;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;10;Highly Urban/ Urban;4;dev_premium;2022;2
+938;F;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Masters;Private;Minivan;no;;Highly Urban/ Urban;0;dev_integral;2022;1
+939;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Minivan;yes;;Highly Urban/ Urban;0;dev_integral;2022;5
+940;M;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Van;yes;12;Highly Urban/ Urban;1;dev_premium;2022;1
+941;M;[100k€ et +];36-45 ans;[300k€ et +];Non;0;High School;Commercial;SUV;no;1;Highly Urban/ Urban;1;dev_integral;2022;5
+942;F;[100k€ et +];18-25 ans;[300k€ et +];Oui;3;Bachelors;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;3;dev_premium;2022;2
+943;M;[20-40k€[;46-55 ans;[200-300k€[;Oui;0;Bachelors;Private;SUV;no;8;Highly Urban/ Urban;0;dev_express;2022;1
+944;F;[100k€ et +];56-65 ans;[0-100k€[;Non;0;Masters;Commercial;Pickup;no;;Highly Urban/ Urban;0;dev_express;2022;3
+945;F;[40-60k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;Sports Car;no;8;Highly Urban/ Urban;4;dev_express;2022;4
+946;F;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;16;Highly Urban/ Urban;6;dev_integral;2022;1
+947;F;Non renseigné;18-25 ans;[0-100k€[;Oui;0;High School;Private;Minivan;yes;8;Highly Urban/ Urban;1;dev_express;2022;3
+948;M;[60-80k€[;26-35 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;no;10;Highly Urban/ Urban;0;dev_premium;2022;4
+949;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;no;13;Highly Urban/ Urban;3;dev_integral;2022;1
+950;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;Minivan;yes;19;Highly Urban/ Urban;0;dev_integral;2022;1
+951;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;3;Bachelors;Private;SUV;no;11;Highly Urban/ Urban;1;dev_premium;2022;5
+952;F;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;Masters;Private;SUV;no;19;Highly Urban/ Urban;2;dev_express;2022;3
+953;M;[0-20k€[;26-35 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;5;Highly Rural/ Rural;2;dev_integral;2022;5
+954;M;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;Minivan;no;19;Highly Urban/ Urban;2;dev_integral;2022;2
+955;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;8;Highly Urban/ Urban;2;dev_express;2022;1
+956;M;[0-20k€[;36-45 ans;[100-200k€[;Oui;2;Bachelors;Private;SUV;no;11;Highly Rural/ Rural;4;dev_vip;2022;4
+957;F;Non renseigné;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;4
+958;M;[20-40k€[;66 ans et +;[100-200k€[;Oui;1;High School;Commercial;Pickup;yes;7;Highly Urban/ Urban;0;dev_premium;2022;2
+959;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;PhD;Commercial;Panel Truck;yes;15;Highly Urban/ Urban;0;dev_express;2022;4
+960;M;[0-20k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Sports Car;no;1;Highly Rural/ Rural;0;dev_premium;2022;4
+961;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;Bachelors;Commercial;Minivan;yes;8;Highly Urban/ Urban;2;dev_premium;2022;2
+962;F;[40-60k€[;56-65 ans;Non renseigné;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;6;dev_premium;2022;2
+963;M;[100k€ et +];66 ans et +;[0-100k€[;Non;0;PhD;Private;SUV;no;15;Highly Urban/ Urban;1;dev_premium;2022;5
+964;F;[100k€ et +];46-55 ans;[300k€ et +];Oui;2;Masters;Private;Minivan;no;20;Highly Urban/ Urban;0;dev_integral;2022;3
+965;F;[60-80k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;Minivan;no;;Highly Urban/ Urban;5;dev_express;2022;1
+966;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Commercial;Panel Truck;no;12;Highly Urban/ Urban;1;dev_express;2022;5
+967;M;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;SUV;no;16;Highly Urban/ Urban;0;dev_express;2022;3
+968;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;PhD;Private;Sports Car;yes;;Highly Urban/ Urban;0;dev_integral;2022;4
+969;M;[20-40k€[;36-45 ans;Non renseigné;Oui;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+970;F;[60-80k€[;46-55 ans;[200-300k€[;Non;0;Masters;Private;Minivan;no;22;Highly Urban/ Urban;1;dev_express;2022;2
+971;M;[40-60k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;0;dev_premium;2022;4
+972;F;[40-60k€[;36-45 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;4;dev_premium;2022;2
+973;M;[0-20k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Private;SUV;no;13;Highly Rural/ Rural;0;dev_express;2022;1
+974;F;[0-20k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_express;2022;4
+975;F;[80-100k€[;66 ans et +;[0-100k€[;Non;0;Masters;Commercial;Van;no;18;Highly Urban/ Urban;0;dev_integral;2022;2
+976;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;3;dev_express;2022;4
+977;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Masters;Private;Minivan;no;17;Highly Urban/ Urban;2;dev_express;2022;2
+978;F;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;1;dev_integral;2022;5
+979;F;[0-20k€[;56-65 ans;[100-200k€[;Oui;2;High School;Private;Pickup;yes;1;Highly Urban/ Urban;2;dev_integral;2022;3
+980;F;[20-40k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;7;Highly Urban/ Urban;0;dev_integral;2022;4
+981;F;[60-80k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;no;13;Highly Urban/ Urban;5;dev_integral;2022;3
+982;M;[100k€ et +];66 ans et +;Non renseigné;Non;0;PhD;Private;Minivan;yes;16;Highly Urban/ Urban;0;dev_express;2022;3
+983;F;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;10;Highly Urban/ Urban;0;dev_express;2022;5
+984;F;[60-80k€[;18-25 ans;[100-200k€[;Oui;0;Masters;Private;Pickup;no;21;Highly Urban/ Urban;3;dev_integral;2022;2
+985;M;[100k€ et +];56-65 ans;[300k€ et +];Oui;0;PhD;Commercial;Panel Truck;no;23;Highly Urban/ Urban;1;dev_express;2022;3
+986;F;[40-60k€[;56-65 ans;[200-300k€[;Non;0;High School;Commercial;Panel Truck;no;8;Highly Urban/ Urban;2;dev_premium;2022;3
+987;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;0;dev_integral;2022;4
+988;M;[60-80k€[;36-45 ans;[200-300k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;3;dev_express;2022;3
+989;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;17;Highly Urban/ Urban;6;dev_express;2022;3
+990;F;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Commercial;Pickup;no;1;Highly Rural/ Rural;0;dev_premium;2022;5
+991;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;Bachelors;Commercial;Sports Car;no;9;Highly Urban/ Urban;5;dev_integral;2022;1
+992;F;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Pickup;yes;11;Highly Urban/ Urban;3;dev_integral;2022;1
+993;F;Non renseigné;56-65 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+994;F;[40-60k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+995;M;[20-40k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Sports Car;no;1;Highly Urban/ Urban;3;dev_express;2022;1
+996;F;[80-100k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Private;Sports Car;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+997;M;Non renseigné;26-35 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;8;Highly Rural/ Rural;1;dev_integral;2022;4
+998;M;[60-80k€[;66 ans et +;Non renseigné;Non;0;Masters;Commercial;Van;yes;1;Highly Urban/ Urban;2;dev_integral;2022;4
+999;M;[100k€ et +];66 ans et +;Non renseigné;Non;0;Masters;Commercial;Pickup;no;16;Highly Urban/ Urban;0;dev_express;2022;5
+1000;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;SUV;no;11;Highly Urban/ Urban;0;dev_express;2022;2
+1001;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;SUV;no;4;Highly Rural/ Rural;2;dev_integral;2022;2
+1002;F;[40-60k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;SUV;yes;6;Highly Urban/ Urban;7;dev_express;2022;3
+1003;F;Non renseigné;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;5;Highly Rural/ Rural;0;dev_integral;2022;4
+1004;M;[40-60k€[;36-45 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;no;14;Highly Urban/ Urban;2;dev_integral;2022;5
+1005;F;[0-20k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;SUV;no;;Highly Urban/ Urban;0;dev_integral;2022;2
+1006;F;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;Minivan;yes;4;Highly Urban/ Urban;0;dev_express;2022;3
+1007;M;[0-20k€[;46-55 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;5
+1008;F;[0-20k€[;46-55 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;3;dev_express;2022;2
+1009;M;[40-60k€[;56-65 ans;[200-300k€[;Oui;1;Masters;Commercial;Panel Truck;no;12;Highly Urban/ Urban;0;dev_express;2022;2
+1010;F;[20-40k€[;56-65 ans;[0-100k€[;Oui;0;Masters;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;4
+1011;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;2;dev_integral;2022;3
+1012;M;[40-60k€[;26-35 ans;[100-200k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;2;dev_express;2022;3
+1013;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;0;Bachelors;Private;Pickup;no;1;Highly Urban/ Urban;10;dev_express;2022;3
+1014;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Rural/ Rural;0;dev_express;2022;3
+1015;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;0;dev_express;2022;5
+1016;M;[60-80k€[;56-65 ans;[200-300k€[;Oui;2;Bachelors;Private;Minivan;yes;9;Highly Urban/ Urban;6;dev_integral;2022;5
+1017;M;[100k€ et +];66 ans et +;[0-100k€[;Non;0;Masters;Private;Minivan;yes;18;Highly Rural/ Rural;0;dev_express;2022;3
+1018;M;[100k€ et +];36-45 ans;[300k€ et +];Oui;2;Masters;Private;Minivan;yes;14;Highly Urban/ Urban;0;dev_premium;2022;3
+1019;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;High School;Commercial;Minivan;yes;10;Highly Urban/ Urban;3;dev_express;2022;3
+1020;F;[40-60k€[;18-25 ans;[200-300k€[;Non;0;Masters;Private;Minivan;yes;18;Highly Urban/ Urban;5;dev_premium;2022;1
+1021;F;[0-20k€[;66 ans et +;[0-100k€[;Non;0;High School;Private;Sports Car;no;7;Highly Rural/ Rural;3;dev_premium;2022;5
+1022;F;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Private;Sports Car;no;18;Highly Urban/ Urban;0;dev_premium;2022;1
+1023;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;1;Highly Rural/ Rural;1;dev_express;2022;5
+1024;M;[80-100k€[;56-65 ans;[200-300k€[;Oui;0;Masters;Private;SUV;no;;Highly Urban/ Urban;0;dev_integral;2022;5
+1025;M;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;Masters;Private;Sports Car;no;15;Highly Urban/ Urban;0;dev_premium;2022;3
+1026;F;[100k€ et +];66 ans et +;[200-300k€[;Non;0;Bachelors;Private;SUV;no;15;Highly Urban/ Urban;4;dev_express;2022;2
+1027;F;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Private;SUV;no;6;Highly Urban/ Urban;4;dev_express;2022;5
+1028;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;11;Highly Urban/ Urban;1;dev_integral;2022;1
+1029;M;[20-40k€[;26-35 ans;[0-100k€[;Oui;1;High School;Private;SUV;no;6;Highly Urban/ Urban;2;dev_integral;2022;5
+1030;M;[100k€ et +];26-35 ans;[300k€ et +];Non;0;Bachelors;Private;Van;yes;1;Highly Urban/ Urban;4;dev_express;2022;4
+1031;F;[40-60k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Pickup;yes;11;Highly Urban/ Urban;5;dev_vip;2022;2
+1032;M;[0-20k€[;36-45 ans;[0-100k€[;Non;0;High School;Private;SUV;no;6;Highly Rural/ Rural;7;dev_integral;2022;2
+1033;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;3;Bachelors;Private;Minivan;no;12;Highly Urban/ Urban;6;dev_integral;2022;1
+1034;M;[60-80k€[;56-65 ans;[200-300k€[;Oui;0;Bachelors;Private;Sports Car;no;;Highly Urban/ Urban;0;dev_express;2022;4
+1035;M;Non renseigné;46-55 ans;Non renseigné;Oui;0;High School;Private;Pickup;no;1;Highly Rural/ Rural;2;dev_premium;2022;5
+1036;M;Non renseigné;46-55 ans;[200-300k€[;Non;0;PhD;Private;Van;no;14;Highly Urban/ Urban;1;dev_express;2022;4
+1037;F;[0-20k€[;36-45 ans;[100-200k€[;Non;0;Masters;Private;Pickup;yes;16;Highly Rural/ Rural;4;dev_integral;2022;3
+1038;F;[20-40k€[;26-35 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Minivan;yes;;Highly Urban/ Urban;6;dev_integral;2022;5
+1039;M;Non renseigné;36-45 ans;[0-100k€[;Oui;0;Bachelors;Commercial;Pickup;yes;8;Highly Rural/ Rural;0;dev_integral;2022;1
+1040;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;1;dev_integral;2022;4
+1041;F;[20-40k€[;26-35 ans;[100-200k€[;Oui;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_integral;2022;4
+1042;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;Masters;Private;SUV;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+1043;F;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Private;SUV;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+1044;M;[60-80k€[;26-35 ans;[200-300k€[;Non;0;Masters;Commercial;Panel Truck;no;15;Highly Urban/ Urban;4;dev_integral;2022;4
+1045;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;Minivan;no;14;Highly Urban/ Urban;1;dev_integral;2022;3
+1046;M;[0-20k€[;36-45 ans;[0-100k€[;Non;0;PhD;Commercial;Sports Car;no;10;Highly Urban/ Urban;6;dev_integral;2022;2
+1047;M;[0-20k€[;26-35 ans;[0-100k€[;Non;0;High School;Private;Sports Car;no;1;Highly Rural/ Rural;0;dev_express;2022;2
+1048;F;[0-20k€[;36-45 ans;[0-100k€[;Non;0;High School;Commercial;Panel Truck;yes;9;Highly Rural/ Rural;0;dev_integral;2022;5
+1049;M;[40-60k€[;46-55 ans;[100-200k€[;Non;0;Bachelors;Private;Minivan;no;8;Highly Urban/ Urban;4;dev_integral;2022;4
+1050;F;[20-40k€[;26-35 ans;[100-200k€[;Non;0;High School;Private;SUV;no;9;Highly Rural/ Rural;3;dev_integral;2022;5
+1051;M;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Private;Minivan;yes;6;Highly Urban/ Urban;0;dev_express;2022;4
+1052;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;High School;Commercial;SUV;no;8;Highly Urban/ Urban;0;dev_integral;2022;1
+1053;M;[0-20k€[;18-25 ans;[0-100k€[;Oui;0;High School;Private;Minivan;yes;1;Highly Urban/ Urban;3;dev_integral;2022;5
+1054;M;Non renseigné;18-25 ans;Non renseigné;Non;0;Bachelors;Commercial;Minivan;no;8;Highly Urban/ Urban;0;dev_integral;2022;5
+1055;F;[20-40k€[;66 ans et +;[0-100k€[;Non;0;Bachelors;Private;Minivan;yes;12;Highly Urban/ Urban;4;dev_premium;2022;1
+1056;M;[60-80k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Panel Truck;no;1;Highly Urban/ Urban;0;dev_integral;2022;1
+1057;M;[80-100k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Pickup;no;17;Highly Urban/ Urban;2;dev_integral;2022;3
+1058;F;[60-80k€[;56-65 ans;[100-200k€[;Oui;0;High School;Commercial;Minivan;no;1;Highly Rural/ Rural;0;dev_integral;2022;5
+1059;F;[60-80k€[;66 ans et +;[200-300k€[;Oui;0;Bachelors;Commercial;Minivan;no;5;Highly Urban/ Urban;1;dev_premium;2022;1
+1060;F;[40-60k€[;18-25 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;0;dev_integral;2022;4
+1061;F;[60-80k€[;66 ans et +;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;no;15;Highly Urban/ Urban;7;dev_integral;2022;2
+1062;M;[100k€ et +];46-55 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;no;15;Highly Urban/ Urban;4;dev_express;2022;2
+1063;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;12;Highly Urban/ Urban;2;dev_express;2022;3
+1064;F;[100k€ et +];18-25 ans;[300k€ et +];Non;2;PhD;Private;SUV;no;;Highly Urban/ Urban;4;dev_express;2022;3
+1065;M;[0-20k€[;36-45 ans;[100-200k€[;Non;0;High School;Private;SUV;no;1;Highly Rural/ Rural;0;dev_express;2022;4
+1066;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;Masters;Private;Van;no;12;Highly Urban/ Urban;4;dev_express;2022;1
+1067;M;[20-40k€[;46-55 ans;[100-200k€[;Non;0;Masters;Private;Minivan;yes;17;Highly Urban/ Urban;3;dev_integral;2022;2
+1068;F;[40-60k€[;66 ans et +;[100-200k€[;Oui;0;Bachelors;Private;Sports Car;no;1;Highly Urban/ Urban;0;dev_integral;2022;3
+1069;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Van;no;1;Highly Urban/ Urban;7;dev_express;2022;2
+1070;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Masters;Private;Van;yes;12;Highly Urban/ Urban;0;dev_integral;2022;1
+1071;F;[100k€ et +];46-55 ans;[300k€ et +];Oui;2;Bachelors;Commercial;Pickup;yes;1;Highly Rural/ Rural;0;dev_express;2022;3
+1072;F;[40-60k€[;36-45 ans;[200-300k€[;Oui;1;High School;Commercial;Van;no;1;Highly Urban/ Urban;0;dev_express;2022;4
+1073;M;[100k€ et +];46-55 ans;[300k€ et +];Oui;1;Bachelors;Commercial;Van;yes;11;Highly Rural/ Rural;0;dev_integral;2022;3
+1074;F;[100k€ et +];26-35 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;19;Highly Urban/ Urban;3;dev_integral;2022;2
+1075;F;[40-60k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Commercial;Pickup;no;12;Highly Urban/ Urban;1;dev_integral;2022;3
+1076;F;[20-40k€[;66 ans et +;[0-100k€[;Oui;1;High School;Private;Van;no;;Highly Urban/ Urban;0;dev_express;2022;2
+1077;F;[20-40k€[;46-55 ans;[0-100k€[;Oui;1;High School;Private;Pickup;yes;7;Highly Urban/ Urban;0;dev_express;2022;2
+1078;F;[40-60k€[;46-55 ans;Non renseigné;Non;0;High School;Private;SUV;no;8;Highly Urban/ Urban;3;dev_integral;2022;3
+1079;F;[20-40k€[;46-55 ans;[0-100k€[;Non;0;Bachelors;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;0;dev_express;2022;4
+1080;M;[60-80k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;Minivan;yes;10;Highly Urban/ Urban;5;dev_express;2022;4
+1081;F;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;yes;1;Highly Urban/ Urban;2;dev_integral;2022;1
+1082;M;[100k€ et +];66 ans et +;[300k€ et +];Oui;0;Masters;Private;Minivan;no;15;Highly Urban/ Urban;0;dev_integral;2022;3
+1083;M;[80-100k€[;36-45 ans;[200-300k€[;Non;0;PhD;Private;Sports Car;no;17;Highly Urban/ Urban;3;dev_express;2022;3
+1084;M;[40-60k€[;18-25 ans;[0-100k€[;Non;0;Masters;Private;SUV;no;18;Highly Urban/ Urban;0;dev_express;2022;2
+1085;F;[80-100k€[;18-25 ans;[300k€ et +];Oui;0;Bachelors;Commercial;Minivan;yes;1;Highly Urban/ Urban;0;dev_integral;2022;4
+1086;F;[0-20k€[;66 ans et +;Non renseigné;Oui;2;High School;Private;Sports Car;no;4;Highly Urban/ Urban;4;dev_express;2022;4
+1087;F;[40-60k€[;36-45 ans;[100-200k€[;Oui;1;High School;Private;Minivan;no;1;Highly Urban/ Urban;5;dev_express;2022;2
+1088;M;Non renseigné;66 ans et +;[300k€ et +];Non;0;Bachelors;Commercial;Van;yes;8;Highly Urban/ Urban;2;dev_express;2022;1
+1089;F;[40-60k€[;18-25 ans;[100-200k€[;Non;0;Masters;Private;SUV;no;14;Highly Urban/ Urban;0;dev_integral;2022;3
+1090;M;[80-100k€[;46-55 ans;[200-300k€[;Oui;0;High School;Commercial;Van;yes;1;Highly Urban/ Urban;3;dev_express;2022;1
+1091;M;[20-40k€[;56-65 ans;[0-100k€[;Non;0;High School;Private;Pickup;yes;1;Highly Urban/ Urban;0;dev_integral;2022;2
+1092;F;[20-40k€[;56-65 ans;[100-200k€[;Oui;0;Masters;Private;Sports Car;yes;6;Highly Urban/ Urban;8;dev_integral;2022;2
+1093;F;[60-80k€[;36-45 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Pickup;no;6;Highly Rural/ Rural;0;dev_integral;2022;4
+1094;F;[80-100k€[;36-45 ans;Non renseigné;Non;0;Masters;Commercial;Panel Truck;yes;16;Highly Rural/ Rural;0;dev_integral;2022;4
+1095;F;[0-20k€[;18-25 ans;[0-100k€[;Oui;2;PhD;Commercial;Pickup;no;19;Highly Urban/ Urban;0;dev_integral;2022;3
+1096;F;[80-100k€[;46-55 ans;[0-100k€[;Oui;1;Bachelors;Private;Minivan;no;13;Highly Urban/ Urban;5;dev_premium;2022;3
+1097;F;[0-20k€[;36-45 ans;[0-100k€[;Oui;0;High School;Private;Minivan;no;8;Highly Urban/ Urban;4;dev_express;2022;1
+1098;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Bachelors;Commercial;Panel Truck;yes;;Highly Rural/ Rural;1;dev_integral;2022;2
+1099;M;[100k€ et +];18-25 ans;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;12;Highly Urban/ Urban;4;dev_express;2022;1
+1100;M;Non renseigné;66 ans et +;[200-300k€[;Oui;2;Bachelors;Commercial;SUV;no;9;Highly Urban/ Urban;3;dev_express;2022;2
+1101;M;[100k€ et +];36-45 ans;[300k€ et +];Oui;0;PhD;Private;Van;no;13;Highly Urban/ Urban;0;dev_vip;2022;3
+1102;F;[20-40k€[;66 ans et +;[0-100k€[;Non;0;Masters;Private;Minivan;yes;9;Highly Rural/ Rural;2;dev_integral;2022;3
+1103;M;[100k€ et +];36-45 ans;[0-100k€[;Non;0;Masters;Private;Minivan;yes;8;Highly Urban/ Urban;1;dev_express;2022;4
+1104;F;[80-100k€[;56-65 ans;[0-100k€[;Non;0;Bachelors;Commercial;SUV;no;9;Highly Urban/ Urban;0;dev_integral;2022;5
+1105;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Bachelors;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_express;2022;4
+1106;M;[100k€ et +];18-25 ans;[300k€ et +];Oui;3;Masters;Commercial;Panel Truck;no;16;Highly Urban/ Urban;9;dev_express;2022;1
+1107;M;[60-80k€[;18-25 ans;[200-300k€[;Non;0;Masters;Commercial;Panel Truck;yes;12;Highly Urban/ Urban;0;dev_premium;2022;3
+1108;M;[40-60k€[;18-25 ans;[200-300k€[;Oui;0;Bachelors;Private;SUV;no;10;Highly Urban/ Urban;0;dev_integral;2022;1
+1109;F;[80-100k€[;56-65 ans;[200-300k€[;Non;0;Bachelors;Commercial;Van;no;8;Highly Urban/ Urban;8;dev_integral;2022;2
+1110;M;[100k€ et +];36-45 ans;[300k€ et +];Oui;0;Masters;Private;SUV;no;14;Highly Urban/ Urban;5;dev_premium;2022;3
+1111;M;[0-20k€[;56-65 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;no;1;Highly Urban/ Urban;1;dev_integral;2022;3
+1112;M;[40-60k€[;26-35 ans;[100-200k€[;Non;0;Masters;Private;Sports Car;no;21;Highly Urban/ Urban;0;dev_express;2022;2
+1113;M;[0-20k€[;66 ans et +;[100-200k€[;Non;0;Bachelors;Private;Sports Car;no;1;Highly Urban/ Urban;1;dev_integral;2022;5
+1114;M;[20-40k€[;56-65 ans;[100-200k€[;Non;0;High School;Private;Van;yes;4;Highly Urban/ Urban;3;dev_express;2022;3
+1115;F;[40-60k€[;56-65 ans;[0-100k€[;Non;0;Masters;Private;Minivan;no;16;Highly Urban/ Urban;0;dev_integral;2022;5
+1116;F;[40-60k€[;36-45 ans;[200-300k€[;Non;0;Masters;Private;Pickup;yes;10;Highly Urban/ Urban;0;dev_integral;2022;4
+1117;M;[20-40k€[;18-25 ans;Non renseigné;Oui;0;High School;Private;Pickup;yes;7;Highly Urban/ Urban;1;dev_express;2022;1
+1118;F;[40-60k€[;36-45 ans;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;1;Highly Urban/ Urban;1;dev_integral;2022;3
+1119;M;[40-60k€[;66 ans et +;[200-300k€[;Non;0;High School;Private;Minivan;yes;9;Highly Urban/ Urban;0;dev_express;2022;2
+1120;F;[80-100k€[;26-35 ans;[200-300k€[;Non;0;PhD;Private;Minivan;yes;12;Highly Urban/ Urban;1;dev_integral;2022;4
+1121;M;[80-100k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;Sports Car;no;9;Highly Urban/ Urban;0;dev_integral;2022;5
+1122;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;yes;15;Highly Urban/ Urban;1;dev_integral;2022;3
+1123;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;Masters;Commercial;Panel Truck;yes;12;Highly Urban/ Urban;1;dev_premium;2022;2
+1124;M;[20-40k€[;18-25 ans;[100-200k€[;Oui;1;High School;Commercial;Minivan;no;4;Highly Urban/ Urban;2;dev_integral;2022;1
+1125;F;[60-80k€[;18-25 ans;[200-300k€[;Oui;0;Bachelors;Commercial;Pickup;no;11;Highly Rural/ Rural;0;dev_express;2022;3
+1126;M;[60-80k€[;18-25 ans;Non renseigné;Non;0;Bachelors;Private;Pickup;yes;12;Highly Urban/ Urban;1;dev_integral;2022;3
+1127;M;[0-20k€[;18-25 ans;[0-100k€[;Non;0;High School;Commercial;Minivan;yes;11;Highly Rural/ Rural;0;dev_express;2022;3
+1128;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;High School;Private;SUV;no;8;Highly Rural/ Rural;0;dev_integral;2022;5
+1129;M;[100k€ et +];18-25 ans;[300k€ et +];Non;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;4;dev_integral;2022;3
+1130;F;[60-80k€[;18-25 ans;[200-300k€[;Non;0;High School;Private;SUV;no;4;Highly Urban/ Urban;5;dev_integral;2022;5
+1131;F;[100k€ et +];66 ans et +;[300k€ et +];Non;0;PhD;Private;SUV;no;12;Highly Urban/ Urban;1;dev_integral;2022;4
+1132;F;[20-40k€[;26-35 ans;Non renseigné;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;0;dev_express;2022;4
+1133;F;[60-80k€[;36-45 ans;[200-300k€[;Oui;0;Bachelors;Private;Minivan;yes;8;Highly Urban/ Urban;3;dev_express;2022;1
+1134;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;10;Highly Rural/ Rural;1;dev_integral;2022;2
+1135;M;[40-60k€[;26-35 ans;[100-200k€[;Oui;0;Bachelors;Private;SUV;no;7;Highly Urban/ Urban;0;dev_integral;2022;3
+1136;F;[20-40k€[;66 ans et +;[100-200k€[;Oui;0;PhD;Private;SUV;no;12;Highly Urban/ Urban;0;dev_integral;2022;5
+1137;F;[20-40k€[;56-65 ans;[100-200k€[;Non;0;Masters;Private;SUV;no;;Highly Urban/ Urban;3;dev_express;2022;5
+1138;F;[20-40k€[;18-25 ans;[0-100k€[;Non;0;Bachelors;Private;Sports Car;no;2;Highly Urban/ Urban;10;dev_integral;2022;2
+1139;F;[20-40k€[;46-55 ans;[0-100k€[;Non;0;High School;Private;SUV;no;10;Highly Urban/ Urban;0;dev_express;2022;3
+1140;M;[20-40k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Pickup;no;1;Highly Urban/ Urban;3;dev_integral;2022;4
+1141;M;[0-20k€[;66 ans et +;[0-100k€[;Oui;1;Bachelors;Private;Sports Car;no;12;Highly Rural/ Rural;0;dev_integral;2022;2
+1142;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Commercial;Pickup;yes;7;Highly Rural/ Rural;2;dev_express;2022;2
+1143;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;PhD;Private;Pickup;yes;22;Highly Urban/ Urban;4;dev_integral;2022;5
+1144;F;[80-100k€[;66 ans et +;[200-300k€[;Oui;2;Bachelors;Commercial;Panel Truck;no;;Highly Rural/ Rural;0;dev_integral;2022;5
+1145;M;[0-20k€[;66 ans et +;Non renseigné;Oui;0;High School;Private;Sports Car;no;7;Highly Urban/ Urban;2;dev_express;2022;3
+1146;M;[60-80k€[;46-55 ans;[0-100k€[;Non;0;PhD;Private;Minivan;yes;21;Highly Urban/ Urban;3;dev_express;2022;1
+1147;M;[60-80k€[;66 ans et +;[0-100k€[;Oui;0;High School;Private;SUV;no;1;Highly Urban/ Urban;7;dev_integral;2022;3
+1148;F;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;6;Highly Rural/ Rural;0;dev_express;2022;1
+1149;F;[40-60k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;yes;7;Highly Urban/ Urban;0;dev_premium;2022;5
+1150;M;[60-80k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Minivan;no;10;Highly Urban/ Urban;7;dev_express;2022;4
+1151;M;[20-40k€[;56-65 ans;[100-200k€[;Oui;1;High School;Commercial;Pickup;no;9;Highly Urban/ Urban;3;dev_express;2022;5
+1152;M;[100k€ et +];56-65 ans;[0-100k€[;Non;0;Masters;Commercial;Panel Truck;yes;20;Highly Urban/ Urban;5;dev_integral;2022;2
+1153;M;[20-40k€[;66 ans et +;[100-200k€[;Non;0;High School;Private;SUV;no;8;Highly Rural/ Rural;1;dev_integral;2022;1
+1154;F;[100k€ et +];56-65 ans;[300k€ et +];Non;0;Masters;Private;Minivan;yes;20;Highly Urban/ Urban;2;dev_express;2022;5
+1155;M;[40-60k€[;18-25 ans;[100-200k€[;Non;0;High School;Private;Minivan;no;1;Highly Rural/ Rural;2;dev_express;2022;5
+1156;F;[60-80k€[;56-65 ans;[200-300k€[;Non;0;High School;Private;Minivan;no;1;Highly Urban/ Urban;3;dev_integral;2022;1
+1157;F;[80-100k€[;66 ans et +;[200-300k€[;Non;0;Bachelors;Commercial;Van;no;4;Highly Urban/ Urban;6;dev_premium;2022;1
+1158;M;[40-60k€[;66 ans et +;[0-100k€[;Non;1;High School;Private;Minivan;no;1;Highly Rural/ Rural;0;dev_integral;2022;5
